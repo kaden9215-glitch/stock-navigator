@@ -3,129 +3,113 @@
     "name": "삼성전자",
     "code": "005930",
     "sector": "KOSPI",
-    "price": 179100,
+    "price": 193750,
     "rsi": {
-      "day": 39.1,
-      "week": 37.9,
-      "month": 52.7
+      "day": 46.9,
+      "week": 41.9,
+      "month": 54.8
     },
-    "mdd": -51.3,
-    "ma20": 195765,
-    "disparity20": -8.5,
-    "volume": 14441255,
-    "vol_ratio": 103.4
+    "mdd": -47.3,
+    "ma20": 191372,
+    "disparity20": 1.2,
+    "volume": 10329203,
+    "vol_ratio": 57.7
   },
   {
     "name": "SK하이닉스",
     "code": "000660",
     "sector": "KOSPI",
-    "price": 1110000,
+    "price": 1287000,
     "rsi": {
-      "day": 43.6,
-      "week": 39.6,
-      "month": 52.4
+      "day": 54.3,
+      "week": 45.3,
+      "month": 55.4
     },
-    "mdd": -62.1,
-    "ma20": 1170953,
-    "disparity20": -5.2,
-    "volume": 3034278,
-    "vol_ratio": 86.0
-  },
-  {
-    "name": "LG에너지솔루션",
-    "code": "373220",
-    "sector": "KOSPI",
-    "price": 316500,
-    "rsi": {
-      "day": 44.3,
-      "week": 41.1,
-      "month": 43.5
-    },
-    "mdd": -36.4,
-    "ma20": 321700,
-    "disparity20": -1.6,
-    "volume": 262216,
-    "vol_ratio": 126.7
+    "mdd": -56.1,
+    "ma20": 1150904,
+    "disparity20": 11.8,
+    "volume": 2358764,
+    "vol_ratio": 46.3
   },
   {
     "name": "삼성바이오로직스",
     "code": "207940",
     "sector": "KOSPI",
-    "price": 1351000,
+    "price": 1307000,
     "rsi": {
-      "day": 45.9,
-      "week": 43.8,
-      "month": 42.8
+      "day": 41.7,
+      "week": 41.1,
+      "month": 41.2
     },
-    "mdd": -32.0,
-    "ma20": 1411750,
-    "disparity20": -4.3,
-    "volume": 33686,
-    "vol_ratio": 71.9
+    "mdd": -34.2,
+    "ma20": 1390650,
+    "disparity20": -6.0,
+    "volume": 33820,
+    "vol_ratio": 35.7
   },
   {
     "name": "현대차",
     "code": "005380",
     "sector": "KOSPI",
-    "price": 269000,
+    "price": 270500,
     "rsi": {
-      "day": 46.2,
-      "week": 33.1,
-      "month": 46.3
+      "day": 46.8,
+      "week": 33.4,
+      "month": 46.4
     },
-    "mdd": -65.1,
-    "ma20": 268018,
-    "disparity20": 0.4,
-    "volume": 387943,
-    "vol_ratio": 105.0
+    "mdd": -64.9,
+    "ma20": 267653,
+    "disparity20": 1.1,
+    "volume": 316384,
+    "vol_ratio": 64.2
   },
   {
     "name": "POSCO홀딩스",
     "code": "005490",
     "sector": "KOSPI",
-    "price": 258500,
+    "price": 258000,
     "rsi": {
-      "day": 45.2,
-      "week": 35.8,
-      "month": 44.8
+      "day": 45.0,
+      "week": 35.6,
+      "month": 44.7
     },
-    "mdd": -51.4,
-    "ma20": 261979,
-    "disparity20": -1.3,
-    "volume": 155188,
-    "vol_ratio": 119.1
+    "mdd": -51.5,
+    "ma20": 259961,
+    "disparity20": -0.8,
+    "volume": 105195,
+    "vol_ratio": 41.7
   },
   {
     "name": "기아",
     "code": "000270",
     "sector": "KOSPI",
-    "price": 94700,
+    "price": 96650,
     "rsi": {
-      "day": 44.5,
-      "week": 34.5,
-      "month": 43.1
+      "day": 47.8,
+      "week": 36.1,
+      "month": 43.9
     },
-    "mdd": -53.5,
-    "ma20": 94525,
-    "disparity20": 0.2,
-    "volume": 507557,
-    "vol_ratio": 35.1
+    "mdd": -52.5,
+    "ma20": 94837,
+    "disparity20": 1.9,
+    "volume": 623532,
+    "vol_ratio": 70.8
   },
   {
     "name": "NAVER",
     "code": "035420",
     "sector": "KOSPI",
-    "price": 163400,
+    "price": 165200,
     "rsi": {
-      "day": 42.1,
-      "week": 35.3,
-      "month": 39.5
+      "day": 44.0,
+      "week": 36.4,
+      "month": 39.9
     },
-    "mdd": -46.2,
-    "ma20": 172540,
-    "disparity20": -5.3,
-    "volume": 428597,
-    "vol_ratio": 80.9
+    "mdd": -45.7,
+    "ma20": 171480,
+    "disparity20": -3.7,
+    "volume": 332730,
+    "vol_ratio": 73.5
   },
   {
     "name": "LG화학",
@@ -138,186 +122,186 @@
       "month": 43.3
     },
     "mdd": -49.6,
-    "ma20": 224205,
-    "disparity20": -1.7,
-    "volume": 126830,
-    "vol_ratio": 69.8
+    "ma20": 221405,
+    "disparity20": -0.4,
+    "volume": 73059,
+    "vol_ratio": 65.7
   },
   {
     "name": "삼성SDI",
     "code": "006400",
     "sector": "KOSPI",
-    "price": 452500,
+    "price": 465500,
     "rsi": {
-      "day": 47.6,
-      "week": 46.3,
-      "month": 53.6
+      "day": 49.7,
+      "week": 47.6,
+      "month": 54.4
     },
-    "mdd": -37.4,
-    "ma20": 457825,
-    "disparity20": -1.2,
-    "volume": 568317,
-    "vol_ratio": 115.7
+    "mdd": -35.6,
+    "ma20": 449775,
+    "disparity20": 3.5,
+    "volume": 293868,
+    "vol_ratio": 54.2
   },
   {
     "name": "셀트리온",
     "code": "068270",
     "sector": "KOSPI",
-    "price": 221000,
+    "price": 220000,
     "rsi": {
-      "day": 63.3,
-      "week": 67.5,
-      "month": 64.0
+      "day": 61.2,
+      "week": 66.6,
+      "month": 63.5
     },
-    "mdd": -7.5,
-    "ma20": 208945,
-    "disparity20": 5.8,
-    "volume": 644519,
-    "vol_ratio": 178.7
+    "mdd": -8.0,
+    "ma20": 213050,
+    "disparity20": 3.3,
+    "volume": 304428,
+    "vol_ratio": 56.1
   },
   {
     "name": "카카오",
     "code": "035720",
     "sector": "KOSPI",
-    "price": 31050,
+    "price": 30950,
     "rsi": {
-      "day": 49.1,
-      "week": 35.1,
-      "month": 36.1
+      "day": 48.4,
+      "week": 34.9,
+      "month": 36.3
     },
-    "mdd": -51.8,
-    "ma20": 31102,
-    "disparity20": -0.2,
-    "volume": 894568,
-    "vol_ratio": 141.0
+    "mdd": -51.9,
+    "ma20": 31395,
+    "disparity20": -1.4,
+    "volume": 765082,
+    "vol_ratio": 57.2
   },
   {
     "name": "포스코퓨처엠",
     "code": "003670",
     "sector": "KOSPI",
-    "price": 175200,
+    "price": 184000,
     "rsi": {
-      "day": 53.7,
-      "week": 49.0,
-      "month": 50.0
+      "day": 57.4,
+      "week": 52.0,
+      "month": 51.4
     },
-    "mdd": -41.5,
-    "ma20": 167480,
-    "disparity20": 4.6,
-    "volume": 281116,
-    "vol_ratio": 139.4
+    "mdd": -38.6,
+    "ma20": 169405,
+    "disparity20": 8.6,
+    "volume": 166685,
+    "vol_ratio": 60.4
   },
   {
     "name": "현대모비스",
     "code": "012330",
     "sector": "KOSPI",
-    "price": 339000,
+    "price": 336000,
     "rsi": {
-      "day": 47.2,
-      "week": 39.2,
-      "month": 48.3
+      "day": 46.5,
+      "week": 38.8,
+      "month": 48.1
     },
-    "mdd": -58.6,
-    "ma20": 346350,
-    "disparity20": -2.1,
-    "volume": 215819,
-    "vol_ratio": 103.1
+    "mdd": -59.0,
+    "ma20": 345375,
+    "disparity20": -2.7,
+    "volume": 123583,
+    "vol_ratio": 37.3
   },
   {
     "name": "삼성물산",
     "code": "028260",
     "sector": "KOSPI",
-    "price": 259000,
+    "price": 291500,
     "rsi": {
-      "day": 41.9,
-      "week": 37.7,
-      "month": 50.4
+      "day": 54.5,
+      "week": 44.4,
+      "month": 53.7
     },
-    "mdd": -54.2,
-    "ma20": 275175,
-    "disparity20": -5.9,
-    "volume": 139401,
-    "vol_ratio": 74.7
+    "mdd": -48.4,
+    "ma20": 271000,
+    "disparity20": 7.6,
+    "volume": 163580,
+    "vol_ratio": 52.2
   },
   {
     "name": "KB금융",
     "code": "105560",
     "sector": "KOSPI",
-    "price": 145000,
+    "price": 147800,
     "rsi": {
-      "day": 40.1,
-      "week": 41.4,
-      "month": 58.9
+      "day": 44.6,
+      "week": 43.4,
+      "month": 60.1
     },
-    "mdd": -24.4,
-    "ma20": 151871,
-    "disparity20": -4.5,
-    "volume": 640455,
-    "vol_ratio": 50.0
+    "mdd": -22.9,
+    "ma20": 151396,
+    "disparity20": -2.4,
+    "volume": 367048,
+    "vol_ratio": 39.3
   },
   {
     "name": "신한지주",
     "code": "055550",
     "sector": "KOSPI",
-    "price": 83900,
+    "price": 86350,
     "rsi": {
-      "day": 40.2,
-      "week": 37.7,
-      "month": 55.1
+      "day": 46.6,
+      "week": 40.8,
+      "month": 56.8
     },
-    "mdd": -27.4,
-    "ma20": 86275,
-    "disparity20": -2.8,
-    "volume": 648793,
-    "vol_ratio": 107.5
+    "mdd": -25.3,
+    "ma20": 86302,
+    "disparity20": 0.1,
+    "volume": 298749,
+    "vol_ratio": 32.1
   },
   {
     "name": "LG전자",
     "code": "066570",
     "sector": "KOSPI",
-    "price": 144800,
+    "price": 150300,
     "rsi": {
-      "day": 49.1,
-      "week": 42.3,
-      "month": 51.8
+      "day": 52.1,
+      "week": 44.2,
+      "month": 52.5
     },
-    "mdd": -66.8,
-    "ma20": 138140,
-    "disparity20": 4.8,
-    "volume": 896180,
-    "vol_ratio": 280.9
+    "mdd": -65.6,
+    "ma20": 138790,
+    "disparity20": 8.3,
+    "volume": 390564,
+    "vol_ratio": 71.0
   },
   {
     "name": "LG",
     "code": "003550",
     "sector": "KOSPI",
-    "price": 93300,
+    "price": 92400,
     "rsi": {
-      "day": 49.6,
-      "week": 44.0,
-      "month": 51.8
+      "day": 47.9,
+      "week": 43.4,
+      "month": 51.4
     },
-    "mdd": -49.4,
-    "ma20": 90620,
-    "disparity20": 3.0,
-    "volume": 118338,
-    "vol_ratio": 101.0
+    "mdd": -49.9,
+    "ma20": 90265,
+    "disparity20": 2.4,
+    "volume": 91458,
+    "vol_ratio": 39.2
   },
   {
     "name": "SK",
     "code": "034730",
     "sector": "KOSPI",
-    "price": 477000,
+    "price": 554000,
     "rsi": {
-      "day": 49.3,
-      "week": 46.8,
-      "month": 56.9
+      "day": 60.1,
+      "week": 53.0,
+      "month": 61.1
     },
-    "mdd": -45.8,
-    "ma20": 477200,
-    "disparity20": -0.0,
-    "volume": 117803,
-    "vol_ratio": 102.6
+    "mdd": -37.1,
+    "ma20": 481400,
+    "disparity20": 15.1,
+    "volume": 111648,
+    "vol_ratio": 54.2
   },
   {
     "name": "한국전력",
@@ -325,1934 +309,1934 @@
     "sector": "KOSPI",
     "price": 26150,
     "rsi": {
-      "day": 41.3,
+      "day": 42.0,
       "week": 30.9,
       "month": 41.0
     },
     "mdd": -62.4,
-    "ma20": 27737,
-    "disparity20": -5.7,
-    "volume": 894008,
-    "vol_ratio": 91.3
+    "ma20": 27277,
+    "disparity20": -4.1,
+    "volume": 937878,
+    "vol_ratio": 104.9
   },
   {
     "name": "삼성생명",
     "code": "032830",
     "sector": "KOSPI",
-    "price": 235500,
+    "price": 279000,
     "rsi": {
-      "day": 45.3,
-      "week": 42.2,
-      "month": 54.6
+      "day": 59.8,
+      "week": 50.5,
+      "month": 61.5
     },
-    "mdd": -54.4,
-    "ma20": 245000,
-    "disparity20": -3.9,
-    "volume": 193829,
-    "vol_ratio": 100.6
+    "mdd": -46.0,
+    "ma20": 246075,
+    "disparity20": 13.4,
+    "volume": 190212,
+    "vol_ratio": 57.1
   },
   {
     "name": "하나금융지주",
     "code": "086790",
     "sector": "KOSPI",
-    "price": 118200,
+    "price": 120150,
     "rsi": {
-      "day": 44.7,
-      "week": 46.5,
-      "month": 63.6
+      "day": 48.5,
+      "week": 48.3,
+      "month": 64.5
     },
-    "mdd": -15.9,
-    "ma20": 120382,
-    "disparity20": -1.8,
-    "volume": 628207,
-    "vol_ratio": 104.2
+    "mdd": -14.6,
+    "ma20": 120999,
+    "disparity20": -0.7,
+    "volume": 252105,
+    "vol_ratio": 23.3
   },
   {
     "name": "SK텔레콤",
     "code": "017670",
     "sector": "KOSPI",
-    "price": 65200,
+    "price": 68200,
     "rsi": {
-      "day": 33.0,
-      "week": 36.5,
-      "month": 48.2
+      "day": 40.1,
+      "week": 39.5,
+      "month": 50.0
     },
-    "mdd": -52.3,
-    "ma20": 74920,
-    "disparity20": -13.0,
-    "volume": 880412,
-    "vol_ratio": 87.5
+    "mdd": -50.1,
+    "ma20": 73822,
+    "disparity20": -7.6,
+    "volume": 828663,
+    "vol_ratio": 75.9
   },
   {
     "name": "삼성에스디에스",
     "code": "018260",
     "sector": "KOSPI",
-    "price": 201500,
+    "price": 216500,
     "rsi": {
-      "day": 45.9,
-      "week": 47.5,
-      "month": 54.0
+      "day": 53.7,
+      "week": 51.7,
+      "month": 56.2
     },
-    "mdd": -48.1,
-    "ma20": 212025,
-    "disparity20": -5.0,
-    "volume": 271291,
-    "vol_ratio": 112.3
+    "mdd": -44.3,
+    "ma20": 213200,
+    "disparity20": 1.5,
+    "volume": 105200,
+    "vol_ratio": 40.8
   },
   {
     "name": "삼성전기",
     "code": "009150",
     "sector": "KOSPI",
-    "price": 821000,
+    "price": 994000,
     "rsi": {
-      "day": 41.0,
-      "week": 40.0,
-      "month": 51.7
+      "day": 53.0,
+      "week": 45.6,
+      "month": 54.6
     },
-    "mdd": -66.0,
-    "ma20": 881000,
-    "disparity20": -6.8,
-    "volume": 920881,
-    "vol_ratio": 116.0
+    "mdd": -58.9,
+    "ma20": 852850,
+    "disparity20": 16.6,
+    "volume": 687991,
+    "vol_ratio": 63.3
   },
   {
     "name": "카카오뱅크",
     "code": "323410",
     "sector": "KOSPI",
-    "price": 22500,
+    "price": 22900,
     "rsi": {
-      "day": 66.9,
-      "week": 56.0,
-      "month": 50.9
+      "day": 67.2,
+      "week": 58.0,
+      "month": 51.9
     },
-    "mdd": -22.5,
-    "ma20": 20893,
-    "disparity20": 7.7,
-    "volume": 671283,
-    "vol_ratio": 100.3
+    "mdd": -21.1,
+    "ma20": 21370,
+    "disparity20": 7.2,
+    "volume": 275051,
+    "vol_ratio": 33.5
   },
   {
     "name": "HMM",
     "code": "011200",
     "sector": "KOSPI",
-    "price": 22400,
+    "price": 23050,
     "rsi": {
-      "day": 52.9,
-      "week": 55.3,
-      "month": 59.2
+      "day": 57.5,
+      "week": 58.3,
+      "month": 61.6
     },
-    "mdd": -10.2,
-    "ma20": 21985,
-    "disparity20": 1.9,
-    "volume": 686980,
-    "vol_ratio": 107.5
+    "mdd": -7.6,
+    "ma20": 21897,
+    "disparity20": 5.3,
+    "volume": 508350,
+    "vol_ratio": 64.1
   },
   {
     "name": "S-Oil",
     "code": "010950",
     "sector": "KOSPI",
-    "price": 99800,
+    "price": 99200,
     "rsi": {
-      "day": 35.6,
-      "week": 38.5,
-      "month": 51.6
+      "day": 36.9,
+      "week": 38.3,
+      "month": 51.4
     },
-    "mdd": -43.2,
-    "ma20": 104590,
-    "disparity20": -4.6,
-    "volume": 146823,
-    "vol_ratio": 70.3
+    "mdd": -43.5,
+    "ma20": 101780,
+    "disparity20": -2.5,
+    "volume": 192602,
+    "vol_ratio": 61.3
   },
   {
     "name": "삼성화재",
     "code": "000810",
     "sector": "KOSPI",
-    "price": 524000,
+    "price": 564000,
     "rsi": {
-      "day": 39.9,
-      "week": 41.3,
-      "month": 54.3
+      "day": 50.8,
+      "week": 46.6,
+      "month": 59.3
     },
-    "mdd": -30.8,
-    "ma20": 561350,
-    "disparity20": -6.7,
-    "volume": 81097,
-    "vol_ratio": 114.3
+    "mdd": -25.5,
+    "ma20": 547850,
+    "disparity20": 2.9,
+    "volume": 58983,
+    "vol_ratio": 72.0
   },
   {
     "name": "KT&G",
     "code": "033780",
     "sector": "KOSPI",
-    "price": 176200,
+    "price": 168200,
     "rsi": {
-      "day": 41.2,
-      "week": 49.5,
-      "month": 64.8
+      "day": 32.8,
+      "week": 44.4,
+      "month": 60.0
     },
-    "mdd": -12.3,
-    "ma20": 182475,
-    "disparity20": -3.4,
-    "volume": 363638,
-    "vol_ratio": 62.8
+    "mdd": -16.3,
+    "ma20": 179290,
+    "disparity20": -6.2,
+    "volume": 270716,
+    "vol_ratio": 55.9
   },
   {
     "name": "우리금융지주",
     "code": "316140",
     "sector": "KOSPI",
-    "price": 31100,
+    "price": 31250,
     "rsi": {
-      "day": 46.8,
-      "week": 47.5,
-      "month": 62.0
+      "day": 48.1,
+      "week": 48.0,
+      "month": 62.3
     },
-    "mdd": -22.0,
-    "ma20": 31363,
-    "disparity20": -0.8,
-    "volume": 826377,
-    "vol_ratio": 84.8
+    "mdd": -21.6,
+    "ma20": 31537,
+    "disparity20": -0.9,
+    "volume": 521662,
+    "vol_ratio": 33.6
   },
   {
     "name": "하이브",
     "code": "352820",
     "sector": "KOSPI",
-    "price": 188600,
+    "price": 181800,
     "rsi": {
-      "day": 63.4,
-      "week": 49.0,
-      "month": 43.4
+      "day": 57.2,
+      "week": 47.0,
+      "month": 42.6
     },
-    "mdd": -53.4,
-    "ma20": 161980,
-    "disparity20": 16.4,
-    "volume": 218730,
-    "vol_ratio": 65.8
+    "mdd": -55.1,
+    "ma20": 167415,
+    "disparity20": 8.6,
+    "volume": 173985,
+    "vol_ratio": 57.5
   },
   {
     "name": "삼성전자우",
     "code": "005935",
     "sector": "KOSPI",
-    "price": 145000,
+    "price": 159000,
     "rsi": {
-      "day": 42.3,
-      "week": 42.2,
-      "month": 57.4
+      "day": 50.3,
+      "week": 46.8,
+      "month": 61.2
     },
-    "mdd": -39.0,
-    "ma20": 156280,
-    "disparity20": -7.2,
-    "volume": 3429562,
-    "vol_ratio": 102.1
+    "mdd": -33.1,
+    "ma20": 153905,
+    "disparity20": 3.3,
+    "volume": 1846462,
+    "vol_ratio": 51.3
   },
   {
     "name": "고려아연",
     "code": "010130",
     "sector": "KOSPI",
-    "price": 811000,
+    "price": 814000,
     "rsi": {
-      "day": 43.0,
-      "week": 37.1,
-      "month": 42.6
+      "day": 43.8,
+      "week": 37.3,
+      "month": 42.7
     },
-    "mdd": -62.4,
-    "ma20": 847073,
-    "disparity20": -4.3,
-    "volume": 16804,
-    "vol_ratio": 133.5
+    "mdd": -62.3,
+    "ma20": 839681,
+    "disparity20": -3.1,
+    "volume": 8378,
+    "vol_ratio": 55.1
   },
   {
     "name": "롯데케미칼",
     "code": "011170",
     "sector": "KOSPI",
-    "price": 45450,
+    "price": 44450,
     "rsi": {
-      "day": 43.9,
-      "week": 33.7,
-      "month": 40.3
+      "day": 41.3,
+      "week": 32.9,
+      "month": 39.9
     },
-    "mdd": -61.6,
-    "ma20": 46185,
-    "disparity20": -1.6,
-    "volume": 54958,
-    "vol_ratio": 80.5
+    "mdd": -62.5,
+    "ma20": 45647,
+    "disparity20": -2.6,
+    "volume": 36855,
+    "vol_ratio": 48.5
   },
   {
     "name": "HD현대중공업",
     "code": "009540",
     "sector": "KOSPI",
-    "price": 230500,
+    "price": 242000,
     "rsi": {
-      "day": 42.3,
-      "week": 30.8,
-      "month": 40.5
+      "day": 50.1,
+      "week": 34.3,
+      "month": 41.8
     },
-    "mdd": -52.0,
-    "ma20": 235375,
-    "disparity20": -2.1,
-    "volume": 127559,
-    "vol_ratio": 122.2
+    "mdd": -49.6,
+    "ma20": 233500,
+    "disparity20": 3.6,
+    "volume": 81825,
+    "vol_ratio": 50.3
   },
   {
     "name": "크래프톤",
     "code": "259960",
     "sector": "KOSPI",
-    "price": 210500,
+    "price": 199500,
     "rsi": {
-      "day": 57.7,
-      "week": 47.3,
-      "month": 34.6
+      "day": 48.4,
+      "week": 43.7,
+      "month": 32.5
     },
-    "mdd": -30.6,
-    "ma20": 202320,
-    "disparity20": 4.0,
-    "volume": 64603,
-    "vol_ratio": 71.7
+    "mdd": -34.3,
+    "ma20": 204365,
+    "disparity20": -2.4,
+    "volume": 66193,
+    "vol_ratio": 66.9
   },
   {
     "name": "삼성중공업",
     "code": "010140",
     "sector": "KOSPI",
-    "price": 14650,
+    "price": 16100,
     "rsi": {
-      "day": 39.1,
-      "week": 26.0,
-      "month": 41.3
+      "day": 50.3,
+      "week": 34.1,
+      "month": 43.8
     },
-    "mdd": -58.6,
-    "ma20": 15910,
-    "disparity20": -7.9,
-    "volume": 3390758,
-    "vol_ratio": 124.2
+    "mdd": -54.5,
+    "ma20": 15684,
+    "disparity20": 2.7,
+    "volume": 2766800,
+    "vol_ratio": 30.2
   },
   {
     "name": "현대제철",
     "code": "004020",
     "sector": "KOSPI",
-    "price": 27150,
+    "price": 26550,
     "rsi": {
-      "day": 45.1,
-      "week": 43.4,
-      "month": 47.8
+      "day": 42.0,
+      "week": 42.3,
+      "month": 47.2
     },
-    "mdd": -45.9,
-    "ma20": 28110,
-    "disparity20": -3.4,
-    "volume": 288011,
-    "vol_ratio": 76.4
+    "mdd": -47.1,
+    "ma20": 27855,
+    "disparity20": -4.7,
+    "volume": 277831,
+    "vol_ratio": 75.1
   },
   {
     "name": "기업은행",
     "code": "024110",
     "sector": "KOSPI",
-    "price": 18610,
+    "price": 18860,
     "rsi": {
-      "day": 40.6,
-      "week": 36.5,
-      "month": 51.9
+      "day": 45.9,
+      "week": 39.3,
+      "month": 52.9
     },
-    "mdd": -33.4,
-    "ma20": 19005,
-    "disparity20": -2.1,
-    "volume": 543827,
-    "vol_ratio": 113.5
+    "mdd": -32.5,
+    "ma20": 19013,
+    "disparity20": -0.8,
+    "volume": 532784,
+    "vol_ratio": 50.2
   },
   {
     "name": "엔씨소프트",
     "code": "036570",
     "sector": "KOSPI",
-    "price": 189000,
+    "price": 186100,
     "rsi": {
-      "day": 47.6,
-      "week": 40.5,
-      "month": 43.9
+      "day": 45.8,
+      "week": 39.7,
+      "month": 43.1
     },
-    "mdd": -45.0,
-    "ma20": 190810,
-    "disparity20": -0.9,
-    "volume": 54347,
-    "vol_ratio": 62.0
+    "mdd": -45.8,
+    "ma20": 189160,
+    "disparity20": -1.6,
+    "volume": 31807,
+    "vol_ratio": 49.6
   },
   {
     "name": "LG이노텍",
     "code": "011070",
     "sector": "KOSPI",
-    "price": 275500,
+    "price": 311000,
     "rsi": {
-      "day": 40.1,
-      "week": 36.5,
-      "month": 46.9
+      "day": 48.9,
+      "week": 39.3,
+      "month": 47.7
     },
-    "mdd": -84.6,
+    "mdd": -82.6,
     "ma20": 281375,
-    "disparity20": -2.1,
-    "volume": 190340,
-    "vol_ratio": 137.1
+    "disparity20": 10.5,
+    "volume": 136154,
+    "vol_ratio": 57.6
   },
   {
     "name": "CJ제일제당",
     "code": "097950",
     "sector": "KOSPI",
-    "price": 187900,
+    "price": 186400,
     "rsi": {
-      "day": 60.8,
-      "week": 50.9,
-      "month": 40.8
+      "day": 58.3,
+      "week": 50.0,
+      "month": 40.1
     },
-    "mdd": -23.7,
-    "ma20": 179372,
-    "disparity20": 4.8,
-    "volume": 41491,
-    "vol_ratio": 96.6
+    "mdd": -24.3,
+    "ma20": 180991,
+    "disparity20": 3.0,
+    "volume": 44711,
+    "vol_ratio": 79.8
   },
   {
     "name": "삼성엔지니어링",
     "code": "028050",
     "sector": "KOSPI",
-    "price": 58600,
+    "price": 61200,
     "rsi": {
-      "day": 47.8,
-      "week": 56.5,
-      "month": 75.1
+      "day": 52.2,
+      "week": 58.5,
+      "month": 79.3
     },
-    "mdd": -16.6,
-    "ma20": 62780,
-    "disparity20": -6.7,
-    "volume": 1472200,
-    "vol_ratio": 101.1
+    "mdd": -12.9,
+    "ma20": 62430,
+    "disparity20": -2.0,
+    "volume": 767002,
+    "vol_ratio": 43.7
   },
   {
     "name": "유한양행",
     "code": "000100",
     "sector": "KOSPI",
-    "price": 83200,
+    "price": 79750,
     "rsi": {
-      "day": 56.3,
-      "week": 51.9,
-      "month": 40.1
+      "day": 49.2,
+      "week": 48.0,
+      "month": 38.1
     },
-    "mdd": -31.9,
-    "ma20": 79895,
-    "disparity20": 4.1,
-    "volume": 188859,
-    "vol_ratio": 104.8
+    "mdd": -34.7,
+    "ma20": 80457,
+    "disparity20": -0.9,
+    "volume": 129881,
+    "vol_ratio": 53.9
   },
   {
     "name": "LS",
     "code": "006260",
     "sector": "KOSPI",
-    "price": 167500,
+    "price": 208500,
     "rsi": {
-      "day": 39.1,
-      "week": 34.6,
-      "month": 44.7
+      "day": 56.5,
+      "week": 42.1,
+      "month": 48.6
     },
-    "mdd": -72.3,
-    "ma20": 180225,
-    "disparity20": -7.1,
-    "volume": 97806,
-    "vol_ratio": 102.3
+    "mdd": -65.5,
+    "ma20": 177810,
+    "disparity20": 17.3,
+    "volume": 206747,
+    "vol_ratio": 107.7
   },
   {
     "name": "한화에어로",
     "code": "012450",
     "sector": "KOSPI",
-    "price": 663000,
+    "price": 694000,
     "rsi": {
-      "day": 44.4,
-      "week": 34.9,
-      "month": 44.0
+      "day": 50.0,
+      "week": 37.1,
+      "month": 45.0
     },
-    "mdd": -59.9,
-    "ma20": 653650,
-    "disparity20": 1.4,
-    "volume": 144570,
-    "vol_ratio": 96.6
+    "mdd": -58.1,
+    "ma20": 646000,
+    "disparity20": 7.4,
+    "volume": 72656,
+    "vol_ratio": 49.6
   },
   {
     "name": "메리츠금융지주",
     "code": "138040",
     "sector": "KOSPI",
-    "price": 124900,
+    "price": 134200,
     "rsi": {
-      "day": 49.3,
-      "week": 51.6,
-      "month": 56.4
+      "day": 60.7,
+      "week": 58.1,
+      "month": 62.8
     },
-    "mdd": -16.6,
-    "ma20": 125510,
-    "disparity20": -0.5,
-    "volume": 124227,
-    "vol_ratio": 108.4
+    "mdd": -10.4,
+    "ma20": 125785,
+    "disparity20": 6.7,
+    "volume": 80688,
+    "vol_ratio": 53.7
   },
   {
     "name": "포스코인터내셔널",
     "code": "047050",
     "sector": "KOSPI",
-    "price": 47750,
+    "price": 49450,
     "rsi": {
-      "day": 45.3,
-      "week": 40.8,
-      "month": 47.4
+      "day": 50.8,
+      "week": 43.6,
+      "month": 48.8
     },
-    "mdd": -46.2,
-    "ma20": 48710,
-    "disparity20": -2.0,
-    "volume": 292926,
-    "vol_ratio": 124.1
+    "mdd": -44.3,
+    "ma20": 48317,
+    "disparity20": 2.3,
+    "volume": 248147,
+    "vol_ratio": 76.6
   },
   {
     "name": "CJ",
     "code": "001040",
     "sector": "KOSPI",
-    "price": 129600,
+    "price": 128300,
     "rsi": {
-      "day": 67.7,
-      "week": 46.0,
-      "month": 46.5
+      "day": 61.8,
+      "week": 45.4,
+      "month": 46.3
     },
-    "mdd": -44.7,
-    "ma20": 114890,
-    "disparity20": 12.8,
-    "volume": 116015,
-    "vol_ratio": 74.2
+    "mdd": -45.3,
+    "ma20": 117440,
+    "disparity20": 9.2,
+    "volume": 29351,
+    "vol_ratio": 42.1
   },
   {
     "name": "한온시스템",
     "code": "018880",
     "sector": "KOSPI",
-    "price": 3150,
+    "price": 3645,
     "rsi": {
-      "day": 47.1,
-      "week": 42.4,
-      "month": 45.0
+      "day": 64.0,
+      "week": 50.8,
+      "month": 49.1
     },
-    "mdd": -47.0,
-    "ma20": 3120,
-    "disparity20": 1.0,
-    "volume": 2466855,
-    "vol_ratio": 105.3
+    "mdd": -38.6,
+    "ma20": 3110,
+    "disparity20": 17.2,
+    "volume": 8822863,
+    "vol_ratio": 61.2
   },
   {
     "name": "CJ대한통운",
     "code": "000120",
     "sector": "KOSPI",
-    "price": 69600,
+    "price": 68300,
     "rsi": {
-      "day": 52.9,
-      "week": 40.5,
-      "month": 40.8
+      "day": 47.7,
+      "week": 38.8,
+      "month": 40.4
     },
-    "mdd": -54.5,
-    "ma20": 68710,
-    "disparity20": 1.3,
-    "volume": 31901,
-    "vol_ratio": 98.8
+    "mdd": -55.3,
+    "ma20": 68985,
+    "disparity20": -1.0,
+    "volume": 19403,
+    "vol_ratio": 27.3
   },
   {
     "name": "삼성증권",
     "code": "016360",
     "sector": "KOSPI",
-    "price": 74700,
+    "price": 80800,
     "rsi": {
-      "day": 50.2,
-      "week": 38.6,
-      "month": 48.8
+      "day": 57.7,
+      "week": 44.4,
+      "month": 52.3
     },
-    "mdd": -54.2,
-    "ma20": 73215,
-    "disparity20": 2.0,
-    "volume": 454868,
-    "vol_ratio": 233.9
+    "mdd": -50.4,
+    "ma20": 73525,
+    "disparity20": 9.9,
+    "volume": 328279,
+    "vol_ratio": 45.7
   },
   {
     "name": "하이트진로",
     "code": "000080",
     "sector": "KOSPI",
-    "price": 16120,
+    "price": 16150,
     "rsi": {
-      "day": 51.3,
-      "week": 52.1,
-      "month": 39.9
+      "day": 52.0,
+      "week": 52.4,
+      "month": 40.3
     },
-    "mdd": -16.5,
-    "ma20": 16205,
-    "disparity20": -0.5,
-    "volume": 78775,
-    "vol_ratio": 126.0
+    "mdd": -16.3,
+    "ma20": 16203,
+    "disparity20": -0.3,
+    "volume": 69223,
+    "vol_ratio": 74.8
   },
   {
     "name": "호텔신라",
     "code": "008770",
     "sector": "KOSPI",
-    "price": 39150,
+    "price": 36350,
     "rsi": {
-      "day": 61.5,
-      "week": 43.3,
-      "month": 45.5
+      "day": 45.5,
+      "week": 38.3,
+      "month": 43.1
     },
-    "mdd": -44.3,
-    "ma20": 36465,
-    "disparity20": 7.4,
-    "volume": 138760,
-    "vol_ratio": 75.2
+    "mdd": -48.3,
+    "ma20": 36700,
+    "disparity20": -1.0,
+    "volume": 184248,
+    "vol_ratio": 86.5
   },
   {
     "name": "한진칼",
     "code": "180640",
     "sector": "KOSPI",
-    "price": 252500,
+    "price": 277000,
     "rsi": {
-      "day": 71.0,
-      "week": 80.7,
-      "month": 76.9
+      "day": 73.7,
+      "week": 83.2,
+      "month": 78.9
     },
-    "mdd": -2.9,
-    "ma20": 211465,
-    "disparity20": 19.4,
-    "volume": 284793,
-    "vol_ratio": 93.9
+    "mdd": -4.8,
+    "ma20": 227825,
+    "disparity20": 21.6,
+    "volume": 199485,
+    "vol_ratio": 57.8
   },
   {
     "name": "한솔케미칼",
     "code": "014680",
     "sector": "KOSPI",
-    "price": 192200,
+    "price": 199800,
     "rsi": {
-      "day": 50.8,
-      "week": 43.0,
-      "month": 48.7
+      "day": 54.8,
+      "week": 44.9,
+      "month": 49.8
     },
-    "mdd": -44.0,
-    "ma20": 182130,
-    "disparity20": 5.5,
-    "volume": 43935,
-    "vol_ratio": 76.5
+    "mdd": -41.8,
+    "ma20": 180850,
+    "disparity20": 10.5,
+    "volume": 21901,
+    "vol_ratio": 49.6
   },
   {
     "name": "GS",
     "code": "078930",
     "sector": "KOSPI",
-    "price": 70000,
+    "price": 75600,
     "rsi": {
-      "day": 30.7,
-      "week": 38.1,
-      "month": 52.2
+      "day": 43.3,
+      "week": 42.3,
+      "month": 54.2
     },
-    "mdd": -47.4,
-    "ma20": 77780,
-    "disparity20": -10.0,
-    "volume": 197109,
-    "vol_ratio": 108.3
+    "mdd": -43.2,
+    "ma20": 76960,
+    "disparity20": -1.8,
+    "volume": 245176,
+    "vol_ratio": 34.2
   },
   {
     "name": "GS리테일",
     "code": "007070",
     "sector": "KOSPI",
-    "price": 21400,
+    "price": 20100,
     "rsi": {
-      "day": 44.3,
-      "week": 43.3,
-      "month": 54.3
+      "day": 35.6,
+      "week": 39.4,
+      "month": 49.9
     },
-    "mdd": -28.5,
-    "ma20": 22295,
-    "disparity20": -4.0,
-    "volume": 91847,
-    "vol_ratio": 157.2
+    "mdd": -32.9,
+    "ma20": 21955,
+    "disparity20": -8.4,
+    "volume": 104401,
+    "vol_ratio": 78.4
   },
   {
     "name": "한화솔루션",
     "code": "009900",
     "sector": "KOSPI",
-    "price": 6110,
+    "price": 6340,
     "rsi": {
-      "day": 40.3,
-      "week": 38.0,
-      "month": 39.8
+      "day": 43.3,
+      "week": 39.8,
+      "month": 40.5
     },
-    "mdd": -59.1,
-    "ma20": 6702,
-    "disparity20": -8.8,
-    "volume": 237061,
-    "vol_ratio": 87.4
+    "mdd": -57.6,
+    "ma20": 6534,
+    "disparity20": -3.0,
+    "volume": 95061,
+    "vol_ratio": 41.7
   },
   {
     "name": "일진머티리얼즈",
     "code": "020150",
     "sector": "KOSPI",
-    "price": 42400,
+    "price": 44300,
     "rsi": {
-      "day": 53.4,
-      "week": 50.6,
-      "month": 54.7
+      "day": 56.1,
+      "week": 52.2,
+      "month": 55.8
     },
-    "mdd": -49.0,
-    "ma20": 37860,
-    "disparity20": 12.0,
-    "volume": 303768,
-    "vol_ratio": 111.8
+    "mdd": -46.7,
+    "ma20": 38372,
+    "disparity20": 15.4,
+    "volume": 167906,
+    "vol_ratio": 75.4
   },
   {
     "name": "현대해상",
     "code": "001450",
     "sector": "KOSPI",
-    "price": 34200,
+    "price": 35250,
     "rsi": {
-      "day": 34.2,
-      "week": 38.5,
-      "month": 51.9
+      "day": 39.6,
+      "week": 40.8,
+      "month": 53.2
     },
-    "mdd": -37.5,
-    "ma20": 37645,
-    "disparity20": -9.2,
-    "volume": 408817,
-    "vol_ratio": 138.4
+    "mdd": -35.6,
+    "ma20": 36477,
+    "disparity20": -3.4,
+    "volume": 197639,
+    "vol_ratio": 40.7
   },
   {
     "name": "현대건설",
     "code": "000720",
     "sector": "KOSPI",
-    "price": 71600,
+    "price": 76500,
     "rsi": {
-      "day": 38.2,
-      "week": 35.8,
-      "month": 46.9
+      "day": 44.7,
+      "week": 38.4,
+      "month": 48.0
     },
-    "mdd": -63.9,
-    "ma20": 78445,
-    "disparity20": -8.7,
-    "volume": 325717,
-    "vol_ratio": 108.4
+    "mdd": -61.4,
+    "ma20": 76610,
+    "disparity20": -0.1,
+    "volume": 204535,
+    "vol_ratio": 55.9
   },
   {
     "name": "NH투자증권",
     "code": "005940",
     "sector": "KOSPI",
-    "price": 24200,
+    "price": 24450,
     "rsi": {
-      "day": 55.9,
-      "week": 43.3,
-      "month": 54.2
+      "day": 55.4,
+      "week": 44.3,
+      "month": 54.4
     },
-    "mdd": -41.0,
-    "ma20": 22855,
-    "disparity20": 5.9,
-    "volume": 751579,
-    "vol_ratio": 162.7
+    "mdd": -40.3,
+    "ma20": 22997,
+    "disparity20": 6.3,
+    "volume": 293891,
+    "vol_ratio": 55.7
   },
   {
     "name": "오리온",
     "code": "001800",
     "sector": "KOSPI",
-    "price": 22550,
+    "price": 21350,
     "rsi": {
-      "day": 41.5,
-      "week": 43.9,
-      "month": 59.5
+      "day": 31.2,
+      "week": 39.4,
+      "month": 54.1
     },
-    "mdd": -23.1,
-    "ma20": 23417,
-    "disparity20": -3.7,
-    "volume": 39759,
-    "vol_ratio": 124.2
+    "mdd": -27.2,
+    "ma20": 23117,
+    "disparity20": -7.6,
+    "volume": 41885,
+    "vol_ratio": 42.3
   },
   {
     "name": "한국타이어앤테크놀로지",
     "code": "161390",
     "sector": "KOSPI",
-    "price": 60300,
+    "price": 55300,
     "rsi": {
-      "day": 48.0,
-      "week": 47.2,
-      "month": 57.6
+      "day": 37.5,
+      "week": 41.2,
+      "month": 53.1
     },
-    "mdd": -21.2,
+    "mdd": -27.8,
     "ma20": 61160,
-    "disparity20": -1.4,
-    "volume": 321361,
-    "vol_ratio": 266.9
+    "disparity20": -9.6,
+    "volume": 188755,
+    "vol_ratio": 44.5
   },
   {
     "name": "한미약품",
     "code": "008930",
     "sector": "KOSPI",
-    "price": 58200,
+    "price": 61000,
     "rsi": {
-      "day": 65.6,
-      "week": 64.0,
-      "month": 65.5
+      "day": 69.1,
+      "week": 66.2,
+      "month": 66.9
     },
-    "mdd": -8.8,
-    "ma20": 52687,
-    "disparity20": 10.5,
-    "volume": 300539,
-    "vol_ratio": 189.9
+    "mdd": -4.4,
+    "ma20": 54985,
+    "disparity20": 10.9,
+    "volume": 72064,
+    "vol_ratio": 35.0
   },
   {
     "name": "롯데정밀화학",
     "code": "004000",
     "sector": "KOSPI",
-    "price": 32050,
+    "price": 31650,
     "rsi": {
-      "day": 37.9,
-      "week": 31.4,
-      "month": 39.9
+      "day": 36.2,
+      "week": 30.9,
+      "month": 39.6
     },
-    "mdd": -55.4,
-    "ma20": 32800,
-    "disparity20": -2.3,
-    "volume": 63527,
-    "vol_ratio": 155.1
+    "mdd": -55.9,
+    "ma20": 32345,
+    "disparity20": -2.1,
+    "volume": 38842,
+    "vol_ratio": 74.4
   },
   {
     "name": "에코프로",
     "code": "086520",
     "sector": "KOSDAQ",
-    "price": 72900,
+    "price": 72500,
     "rsi": {
-      "day": 51.7,
-      "week": 41.6,
-      "month": 46.0
+      "day": 50.8,
+      "week": 41.4,
+      "month": 45.9
     },
-    "mdd": -61.6,
-    "ma20": 69065,
-    "disparity20": 5.6,
-    "volume": 1233759,
-    "vol_ratio": 186.4
+    "mdd": -61.8,
+    "ma20": 69105,
+    "disparity20": 4.9,
+    "volume": 363396,
+    "vol_ratio": 55.9
   },
   {
     "name": "에코프로비엠",
     "code": "247540",
     "sector": "KOSDAQ",
-    "price": 92000,
+    "price": 91100,
     "rsi": {
-      "day": 51.3,
-      "week": 40.3,
+      "day": 50.2,
+      "week": 40.0,
       "month": 41.1
     },
-    "mdd": -64.6,
-    "ma20": 86575,
-    "disparity20": 6.3,
-    "volume": 560931,
-    "vol_ratio": 174.1
+    "mdd": -64.9,
+    "ma20": 86695,
+    "disparity20": 5.1,
+    "volume": 224043,
+    "vol_ratio": 74.9
   },
   {
     "name": "카카오게임즈",
     "code": "293490",
     "sector": "KOSDAQ",
-    "price": 13310,
+    "price": 11510,
     "rsi": {
-      "day": 64.7,
-      "week": 65.1,
-      "month": 50.0
+      "day": 45.1,
+      "week": 53.6,
+      "month": 44.6
     },
-    "mdd": -27.8,
-    "ma20": 12235,
-    "disparity20": 8.8,
-    "volume": 450292,
-    "vol_ratio": 69.7
+    "mdd": -37.6,
+    "ma20": 12330,
+    "disparity20": -6.7,
+    "volume": 1137571,
+    "vol_ratio": 184.8
   },
   {
     "name": "JYP Ent.",
     "code": "035900",
     "sector": "KOSDAQ",
-    "price": 50100,
+    "price": 48950,
     "rsi": {
-      "day": 68.6,
-      "week": 56.9,
-      "month": 41.6
+      "day": 61.1,
+      "week": 54.7,
+      "month": 41.3
     },
-    "mdd": -36.3,
-    "ma20": 43382,
-    "disparity20": 15.5,
-    "volume": 674910,
-    "vol_ratio": 79.6
+    "mdd": -37.8,
+    "ma20": 45235,
+    "disparity20": 8.2,
+    "volume": 204649,
+    "vol_ratio": 33.0
   },
   {
     "name": "스튜디오드래곤",
     "code": "253450",
     "sector": "KOSDAQ",
-    "price": 34750,
+    "price": 32500,
     "rsi": {
-      "day": 83.4,
-      "week": 69.7,
-      "month": 48.8
+      "day": 66.6,
+      "week": 63.3,
+      "month": 46.5
     },
-    "mdd": -31.2,
-    "ma20": 26587,
-    "disparity20": 30.7,
-    "volume": 381326,
-    "vol_ratio": 81.6
+    "mdd": -35.6,
+    "ma20": 27975,
+    "disparity20": 16.2,
+    "volume": 263267,
+    "vol_ratio": 53.1
   },
   {
     "name": "디오",
     "code": "039840",
     "sector": "KOSDAQ",
-    "price": 8440,
+    "price": 8630,
     "rsi": {
-      "day": 44.1,
-      "week": 29.2,
-      "month": 26.2
+      "day": 47.4,
+      "week": 31.2,
+      "month": 26.6
     },
-    "mdd": -56.5,
-    "ma20": 8601,
-    "disparity20": -1.9,
-    "volume": 17689,
-    "vol_ratio": 64.6
+    "mdd": -55.5,
+    "ma20": 8490,
+    "disparity20": 1.6,
+    "volume": 9347,
+    "vol_ratio": 60.7
   },
   {
     "name": "휴젤",
     "code": "145020",
     "sector": "KOSDAQ",
-    "price": 209500,
+    "price": 204000,
     "rsi": {
-      "day": 60.1,
-      "week": 46.5,
-      "month": 41.8
+      "day": 54.5,
+      "week": 44.5,
+      "month": 40.9
     },
-    "mdd": -32.1,
-    "ma20": 196880,
-    "disparity20": 6.4,
-    "volume": 30578,
-    "vol_ratio": 103.9
+    "mdd": -33.9,
+    "ma20": 199955,
+    "disparity20": 2.0,
+    "volume": 14850,
+    "vol_ratio": 35.8
   },
   {
     "name": "동화기업",
     "code": "025900",
     "sector": "KOSDAQ",
-    "price": 5350,
+    "price": 4995,
     "rsi": {
-      "day": 49.2,
-      "week": 38.6,
-      "month": 38.5
+      "day": 43.6,
+      "week": 36.6,
+      "month": 37.8
     },
-    "mdd": -58.8,
-    "ma20": 5174,
-    "disparity20": 3.4,
-    "volume": 173507,
-    "vol_ratio": 140.3
+    "mdd": -61.5,
+    "ma20": 5112,
+    "disparity20": -2.3,
+    "volume": 59789,
+    "vol_ratio": 42.5
   },
   {
     "name": "리노공업",
     "code": "058470",
     "sector": "KOSDAQ",
-    "price": 52400,
+    "price": 53800,
     "rsi": {
-      "day": 48.6,
-      "week": 39.5,
-      "month": 45.1
+      "day": 50.5,
+      "week": 40.5,
+      "month": 45.6
     },
-    "mdd": -59.4,
-    "ma20": 49797,
-    "disparity20": 5.2,
-    "volume": 767847,
-    "vol_ratio": 155.7
+    "mdd": -58.3,
+    "ma20": 49537,
+    "disparity20": 8.6,
+    "volume": 342689,
+    "vol_ratio": 68.3
   },
   {
     "name": "메디톡스",
     "code": "086900",
     "sector": "KOSDAQ",
-    "price": 71900,
+    "price": 71400,
     "rsi": {
-      "day": 57.4,
-      "week": 45.4,
+      "day": 55.7,
+      "week": 44.8,
       "month": 33.6
     },
-    "mdd": -48.1,
-    "ma20": 68200,
-    "disparity20": 5.4,
-    "volume": 15845,
-    "vol_ratio": 152.0
+    "mdd": -48.5,
+    "ma20": 69490,
+    "disparity20": 2.7,
+    "volume": 5019,
+    "vol_ratio": 33.1
   },
   {
     "name": "클래시스",
     "code": "214150",
     "sector": "KOSDAQ",
-    "price": 22700,
+    "price": 22950,
     "rsi": {
-      "day": 40.3,
-      "week": 26.2,
+      "day": 42.7,
+      "week": 26.9,
       "month": 33.1
     },
-    "mdd": -70.7,
-    "ma20": 23785,
-    "disparity20": -4.6,
-    "volume": 454345,
-    "vol_ratio": 97.7
+    "mdd": -70.4,
+    "ma20": 23340,
+    "disparity20": -1.7,
+    "volume": 149252,
+    "vol_ratio": 65.4
   },
   {
     "name": "솔브레인",
     "code": "036830",
     "sector": "KOSDAQ",
-    "price": 36750,
+    "price": 36050,
     "rsi": {
-      "day": 50.3,
-      "week": 45.8,
-      "month": 47.4
+      "day": 48.6,
+      "week": 45.2,
+      "month": 47.0
     },
-    "mdd": -54.5,
-    "ma20": 35695,
-    "disparity20": 3.0,
-    "volume": 51476,
-    "vol_ratio": 191.4
+    "mdd": -55.4,
+    "ma20": 35460,
+    "disparity20": 1.7,
+    "volume": 18078,
+    "vol_ratio": 40.3
   },
   {
     "name": "위메이드",
     "code": "112040",
     "sector": "KOSDAQ",
-    "price": 15600,
+    "price": 14660,
     "rsi": {
-      "day": 62.3,
-      "week": 45.8,
-      "month": 35.8
+      "day": 52.5,
+      "week": 42.1,
+      "month": 34.6
     },
-    "mdd": -55.2,
-    "ma20": 14040,
-    "disparity20": 11.1,
-    "volume": 247794,
-    "vol_ratio": 196.5
+    "mdd": -57.9,
+    "ma20": 14288,
+    "disparity20": 2.6,
+    "volume": 66567,
+    "vol_ratio": 53.2
   },
   {
     "name": "효성티앤씨",
     "code": "298020",
     "sector": "KOSDAQ",
-    "price": 262500,
+    "price": 270000,
     "rsi": {
-      "day": 45.2,
-      "week": 42.1,
-      "month": 47.9
+      "day": 48.7,
+      "week": 43.7,
+      "month": 48.6
     },
-    "mdd": -52.9,
-    "ma20": 279100,
-    "disparity20": -5.9,
-    "volume": 16289,
-    "vol_ratio": 265.3
+    "mdd": -51.5,
+    "ma20": 277775,
+    "disparity20": -2.8,
+    "volume": 9498,
+    "vol_ratio": 84.9
   },
   {
     "name": "천보",
     "code": "393890",
     "sector": "KOSDAQ",
-    "price": 6240,
+    "price": 6750,
     "rsi": {
-      "day": 42.4,
-      "week": 37.2,
-      "month": 42.7
+      "day": 47.5,
+      "week": 39.9,
+      "month": 43.7
     },
-    "mdd": -70.8,
-    "ma20": 6725,
-    "disparity20": -7.2,
-    "volume": 219164,
-    "vol_ratio": 132.4
+    "mdd": -68.4,
+    "ma20": 6523,
+    "disparity20": 3.5,
+    "volume": 89237,
+    "vol_ratio": 57.6
   },
   {
     "name": "영원무역홀딩스",
     "code": "060230",
     "sector": "KOSDAQ",
-    "price": 677,
+    "price": 797,
     "rsi": {
-      "day": 27.0,
-      "week": 30.5,
-      "month": 21.0
+      "day": 42.3,
+      "week": 35.0,
+      "month": 21.8
     },
-    "mdd": -87.7,
-    "ma20": 874,
-    "disparity20": -22.6,
-    "volume": 199436,
-    "vol_ratio": 314.9
+    "mdd": -85.6,
+    "ma20": 850,
+    "disparity20": -6.3,
+    "volume": 79625,
+    "vol_ratio": 10.0
   },
   {
     "name": "코미팜",
     "code": "041960",
     "sector": "KOSDAQ",
-    "price": 8570,
+    "price": 8720,
     "rsi": {
-      "day": 46.4,
-      "week": 48.1,
-      "month": 59.5
+      "day": 49.5,
+      "week": 49.2,
+      "month": 60.2
     },
-    "mdd": -27.9,
-    "ma20": 8562,
-    "disparity20": 0.1,
-    "volume": 156186,
-    "vol_ratio": 153.0
+    "mdd": -26.7,
+    "ma20": 8538,
+    "disparity20": 2.1,
+    "volume": 150848,
+    "vol_ratio": 39.7
   },
   {
     "name": "서울반도체",
     "code": "046890",
     "sector": "KOSDAQ",
-    "price": 8110,
+    "price": 8430,
     "rsi": {
-      "day": 45.9,
-      "week": 44.2,
-      "month": 48.0
+      "day": 49.1,
+      "week": 45.5,
+      "month": 48.7
     },
-    "mdd": -57.2,
-    "ma20": 8645,
-    "disparity20": -6.2,
-    "volume": 575394,
-    "vol_ratio": 133.4
+    "mdd": -55.5,
+    "ma20": 8316,
+    "disparity20": 1.4,
+    "volume": 297946,
+    "vol_ratio": 58.5
   },
   {
     "name": "테스나",
     "code": "131970",
     "sector": "KOSDAQ",
-    "price": 64000,
+    "price": 73200,
     "rsi": {
-      "day": 41.8,
-      "week": 41.9,
-      "month": 49.5
+      "day": 48.9,
+      "week": 45.1,
+      "month": 51.8
     },
-    "mdd": -67.5,
-    "ma20": 69680,
-    "disparity20": -8.2,
-    "volume": 290386,
-    "vol_ratio": 152.1
+    "mdd": -62.8,
+    "ma20": 67925,
+    "disparity20": 7.8,
+    "volume": 172195,
+    "vol_ratio": 57.0
   },
   {
     "name": "오스템임플란트",
     "code": "039200",
     "sector": "KOSDAQ",
-    "price": 37300,
+    "price": 31350,
     "rsi": {
-      "day": 57.9,
-      "week": 49.5,
-      "month": 50.2
+      "day": 40.6,
+      "week": 39.9,
+      "month": 45.0
     },
-    "mdd": -43.5,
-    "ma20": 34862,
-    "disparity20": 7.0,
-    "volume": 351023,
-    "vol_ratio": 238.9
+    "mdd": -52.5,
+    "ma20": 34412,
+    "disparity20": -8.9,
+    "volume": 118729,
+    "vol_ratio": 19.0
   },
   {
     "name": "아프리카TV",
     "code": "067160",
     "sector": "KOSDAQ",
-    "price": 34250,
+    "price": 33150,
     "rsi": {
-      "day": 45.9,
-      "week": 27.5,
-      "month": 21.2
+      "day": 42.6,
+      "week": 25.9,
+      "month": 20.8
     },
-    "mdd": -55.5,
-    "ma20": 35092,
-    "disparity20": -2.4,
-    "volume": 44667,
-    "vol_ratio": 119.9
+    "mdd": -56.9,
+    "ma20": 35010,
+    "disparity20": -5.3,
+    "volume": 15852,
+    "vol_ratio": 53.6
   },
   {
     "name": "예스티",
     "code": "122640",
     "sector": "KOSDAQ",
-    "price": 24750,
+    "price": 24900,
     "rsi": {
-      "day": 50.7,
-      "week": 47.9,
-      "month": 54.2
+      "day": 50.8,
+      "week": 48.1,
+      "month": 54.1
     },
-    "mdd": -43.8,
-    "ma20": 23016,
-    "disparity20": 7.5,
-    "volume": 317718,
-    "vol_ratio": 83.5
+    "mdd": -43.4,
+    "ma20": 23224,
+    "disparity20": 7.2,
+    "volume": 238090,
+    "vol_ratio": 51.6
   },
   {
     "name": "애플",
     "code": "AAPL",
     "sector": "US (미국)",
-    "price": 354.84,
+    "price": 351.19,
     "rsi": {
-      "day": 56.2,
-      "week": 63.3,
-      "month": 74.3
+      "day": 52.4,
+      "week": 61.3,
+      "month": 72.9
     },
-    "mdd": -1.7,
-    "ma20": 349.56,
-    "disparity20": 1.5,
-    "volume": 21331553,
-    "vol_ratio": 94.0
+    "mdd": -2.7,
+    "ma20": 350.17,
+    "disparity20": 0.3,
+    "volume": 38396200,
+    "vol_ratio": 61.7
   },
   {
     "name": "마이크로소프트",
     "code": "MSFT",
     "sector": "US (미국)",
-    "price": 488.11,
+    "price": 475.46,
     "rsi": {
-      "day": 38.8,
-      "week": 51.6,
-      "month": 55.0
+      "day": 34.4,
+      "week": 48.4,
+      "month": 53.1
     },
-    "mdd": -12.5,
-    "ma20": 512.92,
-    "disparity20": -4.8,
-    "volume": 16250586,
-    "vol_ratio": 130.1
+    "mdd": -14.8,
+    "ma20": 511.35,
+    "disparity20": -7.0,
+    "volume": 34178800,
+    "vol_ratio": 84.8
   },
   {
     "name": "엔비디아",
     "code": "NVDA",
     "sector": "US (미국)",
-    "price": 151.02,
+    "price": 156.67,
     "rsi": {
-      "day": 38.4,
-      "week": 35.9,
-      "month": 43.0
+      "day": 41.8,
+      "week": 38.1,
+      "month": 44.6
     },
-    "mdd": -37.9,
-    "ma20": 166.64,
-    "disparity20": -9.4,
-    "volume": 158228580,
-    "vol_ratio": 85.2
+    "mdd": -35.6,
+    "ma20": 164.45,
+    "disparity20": -4.7,
+    "volume": 231589900,
+    "vol_ratio": 81.9
   },
   {
     "name": "알파벳A",
     "code": "GOOGL",
     "sector": "US (미국)",
-    "price": 292.37,
+    "price": 299.98,
     "rsi": {
-      "day": 49.7,
-      "week": 42.3,
-      "month": 52.7
+      "day": 53.6,
+      "week": 44.5,
+      "month": 54.0
     },
-    "mdd": -28.4,
-    "ma20": 283.23,
-    "disparity20": 3.2,
-    "volume": 31863140,
-    "vol_ratio": 140.8
+    "mdd": -26.5,
+    "ma20": 284.42,
+    "disparity20": 5.5,
+    "volume": 41745900,
+    "vol_ratio": 59.2
   },
   {
     "name": "아마존",
     "code": "AMZN",
     "sector": "US (미국)",
-    "price": 257.4,
+    "price": 262.48,
     "rsi": {
-      "day": 50.7,
-      "week": 52.4,
-      "month": 55.7
+      "day": 53.8,
+      "week": 54.3,
+      "month": 56.9
     },
-    "mdd": -10.4,
-    "ma20": 258.56,
-    "disparity20": -0.4,
-    "volume": 21388536,
-    "vol_ratio": 78.5
+    "mdd": -8.6,
+    "ma20": 259.47,
+    "disparity20": 1.2,
+    "volume": 56534200,
+    "vol_ratio": 123.5
   },
   {
     "name": "메타",
     "code": "META",
     "sector": "US (미국)",
-    "price": 632.09,
+    "price": 647.97,
     "rsi": {
-      "day": 51.1,
-      "week": 50.0,
-      "month": 50.4
+      "day": 54.7,
+      "week": 51.6,
+      "month": 51.7
     },
-    "mdd": -18.9,
-    "ma20": 616.34,
-    "disparity20": 2.6,
-    "volume": 9863447,
-    "vol_ratio": 88.5
+    "mdd": -16.9,
+    "ma20": 618.48,
+    "disparity20": 4.8,
+    "volume": 14896900,
+    "vol_ratio": 76.9
   },
   {
     "name": "테슬라",
     "code": "TSLA",
     "sector": "US (미국)",
-    "price": 412.73,
+    "price": 424.46,
     "rsi": {
-      "day": 59.8,
-      "week": 56.0,
-      "month": 53.3
+      "day": 62.6,
+      "week": 57.6,
+      "month": 54.6
     },
-    "mdd": -17.3,
-    "ma20": 382.63,
-    "disparity20": 7.9,
-    "volume": 30531566,
-    "vol_ratio": 114.6
+    "mdd": -14.9,
+    "ma20": 383.71,
+    "disparity20": 10.6,
+    "volume": 34953000,
+    "vol_ratio": 75.1
   },
   {
     "name": "버크셔해서웨이",
     "code": "BRK-B",
     "sector": "US (미국)",
-    "price": 576.64,
+    "price": 573.72,
     "rsi": {
-      "day": 59.1,
-      "week": 67.6,
-      "month": 68.8
+      "day": 56.3,
+      "week": 66.2,
+      "month": 68.3
     },
-    "mdd": -3.4,
-    "ma20": 577.38,
-    "disparity20": -0.1,
-    "volume": 2152929,
-    "vol_ratio": 86.7
+    "mdd": -3.9,
+    "ma20": 578.14,
+    "disparity20": -0.8,
+    "volume": 3425800,
+    "vol_ratio": 46.6
   },
   {
     "name": "브로드컴",
     "code": "AVGO",
     "sector": "US (미국)",
-    "price": 326.82,
+    "price": 341.86,
     "rsi": {
-      "day": 49.4,
-      "week": 45.9,
-      "month": 51.5
+      "day": 53.7,
+      "week": 48.7,
+      "month": 53.8
     },
-    "mdd": -33.8,
-    "ma20": 325.39,
-    "disparity20": 0.4,
-    "volume": 13962301,
-    "vol_ratio": 81.7
+    "mdd": -30.7,
+    "ma20": 326.25,
+    "disparity20": 4.8,
+    "volume": 26325400,
+    "vol_ratio": 73.8
   },
   {
     "name": "TSMC",
     "code": "TSM",
     "sector": "US (미국)",
-    "price": 366.77,
+    "price": 378.32,
     "rsi": {
-      "day": 46.0,
-      "week": 44.3,
-      "month": 56.1
+      "day": 49.1,
+      "week": 46.5,
+      "month": 57.4
     },
-    "mdd": -24.8,
-    "ma20": 373.61,
-    "disparity20": -1.8,
-    "volume": 10838042,
-    "vol_ratio": 114.2
+    "mdd": -22.4,
+    "ma20": 372.52,
+    "disparity20": 1.6,
+    "volume": 13813200,
+    "vol_ratio": 79.6
   },
   {
     "name": "일라이릴리",
     "code": "LLY",
     "sector": "US (미국)",
-    "price": 1402.9,
+    "price": 1376.94,
     "rsi": {
-      "day": 58.1,
-      "week": 63.3,
-      "month": 74.5
+      "day": 52.9,
+      "week": 61.4,
+      "month": 72.2
     },
-    "mdd": -4.9,
-    "ma20": 1399.1,
-    "disparity20": 0.3,
-    "volume": 1342261,
-    "vol_ratio": 76.2
+    "mdd": -6.7,
+    "ma20": 1397.05,
+    "disparity20": -1.4,
+    "volume": 4087600,
+    "vol_ratio": 82.4
   },
   {
     "name": "월마트",
     "code": "WMT",
     "sector": "US (미국)",
-    "price": 129.59,
+    "price": 127.35,
     "rsi": {
-      "day": 60.0,
-      "week": 63.3,
-      "month": 66.0
+      "day": 53.7,
+      "week": 60.3,
+      "month": 63.7
     },
-    "mdd": -3.9,
+    "mdd": -5.6,
     "ma20": 128.0,
-    "disparity20": 1.2,
-    "volume": 11696672,
-    "vol_ratio": 107.5
+    "disparity20": -0.5,
+    "volume": 27905900,
+    "vol_ratio": 63.2
   },
   {
     "name": "JP모건",
     "code": "JPM",
     "sector": "US (미국)",
-    "price": 324.66,
+    "price": 324.11,
     "rsi": {
-      "day": 45.0,
-      "week": 47.1,
-      "month": 59.9
+      "day": 44.7,
+      "week": 46.8,
+      "month": 59.5
     },
-    "mdd": -11.0,
-    "ma20": 332.01,
-    "disparity20": -2.2,
-    "volume": 3467741,
-    "vol_ratio": 98.0
+    "mdd": -11.1,
+    "ma20": 331.07,
+    "disparity20": -2.1,
+    "volume": 5733900,
+    "vol_ratio": 61.5
   },
   {
     "name": "비자",
     "code": "V",
     "sector": "US (미국)",
-    "price": 429.52,
+    "price": 424.97,
     "rsi": {
-      "day": 62.0,
-      "week": 69.1,
-      "month": 71.4
+      "day": 58.0,
+      "week": 66.9,
+      "month": 69.9
     },
-    "mdd": -2.7,
-    "ma20": 420.6,
-    "disparity20": 2.1,
-    "volume": 3538242,
-    "vol_ratio": 95.9
+    "mdd": -3.7,
+    "ma20": 420.58,
+    "disparity20": 1.0,
+    "volume": 6408600,
+    "vol_ratio": 46.8
   },
   {
     "name": "유나이티드헬스",
     "code": "UNH",
     "sector": "US (미국)",
-    "price": 353.22,
+    "price": 350.6,
     "rsi": {
-      "day": 38.8,
-      "week": 42.6,
-      "month": 46.3
+      "day": 38.2,
+      "week": 41.9,
+      "month": 45.9
     },
-    "mdd": -23.0,
-    "ma20": 378.66,
-    "disparity20": -6.7,
-    "volume": 2617294,
-    "vol_ratio": 85.7
+    "mdd": -23.6,
+    "ma20": 376.26,
+    "disparity20": -6.8,
+    "volume": 6625900,
+    "vol_ratio": 91.7
   },
   {
     "name": "엑슨모빌",
     "code": "XOM",
     "sector": "US (미국)",
-    "price": 162.35,
+    "price": 162.11,
     "rsi": {
-      "day": 44.7,
-      "week": 51.8,
-      "month": 62.0
+      "day": 44.4,
+      "week": 51.7,
+      "month": 61.8
     },
-    "mdd": -13.3,
-    "ma20": 164.63,
-    "disparity20": -1.4,
-    "volume": 6477233,
-    "vol_ratio": 76.5
+    "mdd": -13.5,
+    "ma20": 163.76,
+    "disparity20": -1.0,
+    "volume": 13456500,
+    "vol_ratio": 50.9
   },
   {
     "name": "오라클",
     "code": "ORCL",
     "sector": "US (미국)",
-    "price": 110.58,
+    "price": 109.23,
     "rsi": {
-      "day": 43.6,
-      "week": 38.7,
-      "month": 40.2
+      "day": 42.7,
+      "week": 38.1,
+      "month": 40.0
     },
-    "mdd": -55.5,
-    "ma20": 116.18,
-    "disparity20": -4.8,
-    "volume": 13377390,
-    "vol_ratio": 86.3
+    "mdd": -56.0,
+    "ma20": 115.67,
+    "disparity20": -5.6,
+    "volume": 26838600,
+    "vol_ratio": 75.5
   },
   {
     "name": "마스터카드",
     "code": "MA",
     "sector": "US (미국)",
-    "price": 665.29,
+    "price": 661.42,
     "rsi": {
-      "day": 61.9,
-      "week": 68.0,
-      "month": 68.4
+      "day": 59.8,
+      "week": 66.8,
+      "month": 67.7
     },
-    "mdd": -2.4,
-    "ma20": 652.69,
-    "disparity20": 1.9,
-    "volume": 1541763,
-    "vol_ratio": 92.4
+    "mdd": -3.0,
+    "ma20": 652.78,
+    "disparity20": 1.3,
+    "volume": 2529900,
+    "vol_ratio": 50.1
   },
   {
     "name": "홈디포",
     "code": "HD",
     "sector": "US (미국)",
-    "price": 358.24,
+    "price": 355.28,
     "rsi": {
-      "day": 64.8,
-      "week": 60.0,
-      "month": 52.3
+      "day": 61.9,
+      "week": 58.8,
+      "month": 51.7
     },
-    "mdd": -7.9,
-    "ma20": 347.88,
-    "disparity20": 3.0,
-    "volume": 2247073,
-    "vol_ratio": 70.3
+    "mdd": -8.7,
+    "ma20": 348.44,
+    "disparity20": 2.0,
+    "volume": 4805700,
+    "vol_ratio": 60.9
   },
   {
     "name": "P&G",
     "code": "PG",
     "sector": "US (미국)",
-    "price": 172.98,
+    "price": 172.02,
     "rsi": {
-      "day": 66.5,
-      "week": 78.1,
-      "month": 64.2
+      "day": 63.4,
+      "week": 76.1,
+      "month": 63.4
     },
-    "mdd": -0.9,
-    "ma20": 169.07,
-    "disparity20": 2.3,
-    "volume": 3222419,
-    "vol_ratio": 66.2
+    "mdd": -1.5,
+    "ma20": 169.49,
+    "disparity20": 1.5,
+    "volume": 8680800,
+    "vol_ratio": 83.3
   },
   {
     "name": "코스트코",
     "code": "COST",
     "sector": "US (미국)",
-    "price": 1081.04,
+    "price": 1077.06,
     "rsi": {
-      "day": 64.6,
-      "week": 70.4,
-      "month": 65.8
+      "day": 62.9,
+      "week": 69.4,
+      "month": 65.3
     },
-    "mdd": -1.8,
-    "ma20": 1057.2,
-    "disparity20": 2.3,
-    "volume": 1413569,
-    "vol_ratio": 103.4
+    "mdd": -2.2,
+    "ma20": 1060.38,
+    "disparity20": 1.6,
+    "volume": 2852000,
+    "vol_ratio": 65.1
   },
   {
     "name": "존슨앤드존슨",
     "code": "JNJ",
     "sector": "US (미국)",
-    "price": 273.26,
+    "price": 265.81,
     "rsi": {
-      "day": 51.6,
-      "week": 57.6,
-      "month": 83.5
+      "day": 44.4,
+      "week": 53.6,
+      "month": 78.2
     },
-    "mdd": -5.4,
-    "ma20": 274.65,
-    "disparity20": -0.5,
-    "volume": 3334984,
-    "vol_ratio": 102.0
+    "mdd": -8.0,
+    "ma20": 274.37,
+    "disparity20": -3.1,
+    "volume": 10293800,
+    "vol_ratio": 73.9
   },
   {
     "name": "애브비",
     "code": "ABBV",
     "sector": "US (미국)",
-    "price": 290.73,
+    "price": 284.83,
     "rsi": {
-      "day": 52.5,
-      "week": 66.6,
-      "month": 79.3
+      "day": 46.2,
+      "week": 62.3,
+      "month": 75.5
     },
-    "mdd": -4.0,
-    "ma20": 291.49,
-    "disparity20": -0.3,
-    "volume": 3757102,
-    "vol_ratio": 90.3
+    "mdd": -6.0,
+    "ma20": 291.31,
+    "disparity20": -2.2,
+    "volume": 6806800,
+    "vol_ratio": 58.8
   },
   {
     "name": "뱅크오브아메리카",
     "code": "BAC",
     "sector": "US (미국)",
-    "price": 48.87,
+    "price": 48.7,
     "rsi": {
-      "day": 41.9,
-      "week": 38.0,
-      "month": 48.1
+      "day": 41.2,
+      "week": 37.7,
+      "month": 47.9
     },
-    "mdd": -24.7,
-    "ma20": 49.53,
-    "disparity20": -1.4,
-    "volume": 14468922,
-    "vol_ratio": 74.3
+    "mdd": -25.0,
+    "ma20": 49.48,
+    "disparity20": -1.6,
+    "volume": 41961100,
+    "vol_ratio": 88.8
   },
   {
     "name": "세일즈포스",
     "code": "CRM",
     "sector": "US (미국)",
-    "price": 195.98,
+    "price": 194.49,
     "rsi": {
-      "day": 38.1,
-      "week": 45.2,
-      "month": 41.3
+      "day": 37.7,
+      "week": 44.8,
+      "month": 41.2
     },
-    "mdd": -26.8,
-    "ma20": 206.36,
+    "mdd": -27.4,
+    "ma20": 204.65,
     "disparity20": -5.0,
-    "volume": 3812586,
-    "vol_ratio": 151.6
+    "volume": 6491700,
+    "vol_ratio": 55.5
   },
   {
     "name": "넷플릭스",
     "code": "NFLX",
     "sector": "US (미국)",
-    "price": 61.44,
+    "price": 61.02,
     "rsi": {
-      "day": 46.4,
-      "week": 36.3,
-      "month": 33.2
+      "day": 45.1,
+      "week": 35.6,
+      "month": 33.0
     },
     "mdd": -44.0,
-    "ma20": 61.6,
-    "disparity20": -0.2,
-    "volume": 21103693,
-    "vol_ratio": 97.3
+    "ma20": 61.54,
+    "disparity20": -0.8,
+    "volume": 32293300,
+    "vol_ratio": 67.9
   },
   {
     "name": "코카콜라",
     "code": "KO",
     "sector": "US (미국)",
-    "price": 96.26,
+    "price": 93.98,
     "rsi": {
-      "day": 52.5,
-      "week": 65.7,
-      "month": 79.6
+      "day": 45.5,
+      "week": 61.4,
+      "month": 76.3
     },
-    "mdd": -4.3,
-    "ma20": 96.96,
-    "disparity20": -0.7,
-    "volume": 9728471,
-    "vol_ratio": 104.4
+    "mdd": -6.0,
+    "ma20": 96.34,
+    "disparity20": -2.5,
+    "volume": 22833900,
+    "vol_ratio": 89.5
   },
   {
     "name": "쉐브론",
     "code": "CVX",
     "sector": "US (미국)",
-    "price": 213.01,
+    "price": 213.61,
     "rsi": {
-      "day": 49.6,
-      "week": 55.6,
-      "month": 63.9
+      "day": 50.6,
+      "week": 55.9,
+      "month": 63.8
     },
-    "mdd": -9.2,
-    "ma20": 212.55,
-    "disparity20": 0.2,
-    "volume": 2897835,
-    "vol_ratio": 63.0
+    "mdd": -8.9,
+    "ma20": 211.88,
+    "disparity20": 0.8,
+    "volume": 8849900,
+    "vol_ratio": 61.8
   },
   {
     "name": "머크",
     "code": "MRK",
     "sector": "US (미국)",
-    "price": 142.49,
+    "price": 141.1,
     "rsi": {
-      "day": 49.6,
-      "week": 55.1,
-      "month": 71.2
+      "day": 47.4,
+      "week": 54.0,
+      "month": 69.8
     },
-    "mdd": -8.7,
-    "ma20": 143.45,
-    "disparity20": -0.7,
-    "volume": 5797290,
-    "vol_ratio": 94.8
+    "mdd": -9.6,
+    "ma20": 143.07,
+    "disparity20": -1.4,
+    "volume": 13588000,
+    "vol_ratio": 47.3
   },
   {
     "name": "AMD",
     "code": "AMD",
     "sector": "US (미국)",
-    "price": 431.67,
+    "price": 463.7,
     "rsi": {
-      "day": 41.9,
-      "week": 45.5,
-      "month": 58.9
+      "day": 46.8,
+      "week": 48.7,
+      "month": 60.7
     },
-    "mdd": -34.4,
-    "ma20": 478.47,
-    "disparity20": -9.8,
-    "volume": 16894609,
-    "vol_ratio": 75.7
+    "mdd": -29.6,
+    "ma20": 478.12,
+    "disparity20": -3.0,
+    "volume": 29646200,
+    "vol_ratio": 103.4
   },
   {
     "name": "펩시코",
     "code": "PEP",
     "sector": "US (미국)",
-    "price": 142.02,
+    "price": 141.28,
     "rsi": {
-      "day": 54.1,
-      "week": 53.5,
-      "month": 51.0
+      "day": 52.4,
+      "week": 52.6,
+      "month": 50.5
     },
-    "mdd": -14.7,
-    "ma20": 142.23,
-    "disparity20": -0.1,
-    "volume": 2783410,
-    "vol_ratio": 90.2
+    "mdd": -15.1,
+    "ma20": 142.28,
+    "disparity20": -0.7,
+    "volume": 9003900,
+    "vol_ratio": 94.5
   },
   {
     "name": "써모피셔",
     "code": "TMO",
     "sector": "US (미국)",
-    "price": 687.0,
+    "price": 676.96,
     "rsi": {
-      "day": 49.6,
-      "week": 64.5,
-      "month": 69.1
+      "day": 45.9,
+      "week": 62.2,
+      "month": 67.1
     },
-    "mdd": -5.6,
-    "ma20": 694.22,
-    "disparity20": -1.0,
-    "volume": 663249,
-    "vol_ratio": 66.2
+    "mdd": -7.0,
+    "ma20": 693.98,
+    "disparity20": -2.5,
+    "volume": 2183700,
+    "vol_ratio": 105.5
   },
   {
     "name": "어도비",
     "code": "ADBE",
     "sector": "US (미국)",
-    "price": 228.21,
+    "price": 223.14,
     "rsi": {
-      "day": 42.4,
-      "week": 44.0,
-      "month": 35.1
+      "day": 39.1,
+      "week": 42.7,
+      "month": 34.5
     },
-    "mdd": -37.1,
-    "ma20": 236.21,
-    "disparity20": -3.4,
-    "volume": 1931593,
-    "vol_ratio": 111.5
+    "mdd": -38.5,
+    "ma20": 234.7,
+    "disparity20": -4.9,
+    "volume": 3447300,
+    "vol_ratio": 54.7
   },
   {
     "name": "웰스파고",
     "code": "WFC",
     "sector": "US (미국)",
-    "price": 81.93,
+    "price": 81.49,
     "rsi": {
-      "day": 47.2,
-      "week": 48.0,
-      "month": 54.5
+      "day": 45.9,
+      "week": 47.4,
+      "month": 53.9
     },
-    "mdd": -14.3,
-    "ma20": 83.42,
-    "disparity20": -1.8,
-    "volume": 4325887,
-    "vol_ratio": 89.6
+    "mdd": -14.8,
+    "ma20": 83.2,
+    "disparity20": -2.1,
+    "volume": 13736400,
+    "vol_ratio": 109.7
   },
   {
     "name": "액센츄어",
     "code": "ACN",
     "sector": "US (미국)",
-    "price": 237.15,
+    "price": 227.66,
     "rsi": {
-      "day": 50.3,
-      "week": 59.4,
-      "month": 48.9
+      "day": 44.4,
+      "week": 56.1,
+      "month": 47.3
     },
-    "mdd": -16.2,
-    "ma20": 245.04,
-    "disparity20": -3.2,
-    "volume": 2671949,
-    "vol_ratio": 161.2
+    "mdd": -19.5,
+    "ma20": 243.43,
+    "disparity20": -6.5,
+    "volume": 5408500,
+    "vol_ratio": 71.9
   },
   {
     "name": "맥도날드",
     "code": "MCD",
     "sector": "US (미국)",
-    "price": 278.46,
+    "price": 271.82,
     "rsi": {
-      "day": 61.2,
-      "week": 56.6,
-      "month": 49.1
+      "day": 54.3,
+      "week": 53.7,
+      "month": 47.6
     },
-    "mdd": -16.9,
-    "ma20": 275.96,
-    "disparity20": 0.9,
-    "volume": 1926242,
-    "vol_ratio": 117.3
+    "mdd": -18.3,
+    "ma20": 274.45,
+    "disparity20": -1.0,
+    "volume": 4723000,
+    "vol_ratio": 96.7
   },
   {
     "name": "시스코",
     "code": "CSCO",
     "sector": "US (미국)",
-    "price": 98.18,
+    "price": 101.68,
     "rsi": {
-      "day": 47.9,
-      "week": 45.5,
-      "month": 62.9
+      "day": 53.0,
+      "week": 48.6,
+      "month": 65.2
     },
-    "mdd": -24.1,
+    "mdd": -21.4,
     "ma20": 97.27,
-    "disparity20": 0.9,
-    "volume": 7081051,
-    "vol_ratio": 81.9
+    "disparity20": 4.5,
+    "volume": 25111900,
+    "vol_ratio": 64.1
   },
   {
     "name": "퀄컴",
     "code": "QCOM",
     "sector": "US (미국)",
-    "price": 176.16,
+    "price": 170.67,
     "rsi": {
-      "day": 54.0,
-      "week": 51.0,
-      "month": 52.5
+      "day": 50.4,
+      "week": 49.4,
+      "month": 51.5
     },
-    "mdd": -31.6,
-    "ma20": 167.72,
-    "disparity20": 5.0,
-    "volume": 5150176,
-    "vol_ratio": 52.7
+    "mdd": -33.7,
+    "ma20": 167.88,
+    "disparity20": 1.7,
+    "volume": 10250900,
+    "vol_ratio": 45.5
   },
   {
     "name": "GE에어로스페이스",
     "code": "GE",
     "sector": "US (미국)",
-    "price": 331.35,
+    "price": 337.01,
     "rsi": {
-      "day": 56.7,
-      "week": 52.5,
-      "month": 61.1
+      "day": 59.5,
+      "week": 54.0,
+      "month": 62.1
     },
-    "mdd": -14.7,
-    "ma20": 325.12,
-    "disparity20": 1.9,
-    "volume": 1351293,
-    "vol_ratio": 85.1
+    "mdd": -13.2,
+    "ma20": 326.2,
+    "disparity20": 3.3,
+    "volume": 3252700,
+    "vol_ratio": 74.0
   },
   {
     "name": "IBM",
     "code": "IBM",
     "sector": "US (미국)",
-    "price": 246.3,
+    "price": 246.54,
     "rsi": {
       "day": 56.3,
-      "week": 51.6,
+      "week": 51.7,
       "month": 50.3
     },
-    "mdd": -24.9,
-    "ma20": 241.31,
-    "disparity20": 2.1,
-    "volume": 1781251,
-    "vol_ratio": 58.9
+    "mdd": -24.8,
+    "ma20": 241.05,
+    "disparity20": 2.3,
+    "volume": 3470800,
+    "vol_ratio": 37.1
   },
   {
     "name": "캐터필러",
     "code": "CAT",
     "sector": "US (미국)",
-    "price": 575.65,
+    "price": 590.01,
     "rsi": {
-      "day": 43.2,
-      "week": 35.3,
-      "month": 48.0
+      "day": 46.8,
+      "week": 37.0,
+      "month": 48.9
     },
-    "mdd": -46.1,
-    "ma20": 572.41,
-    "disparity20": 0.6,
-    "volume": 2589551,
-    "vol_ratio": 128.5
+    "mdd": -44.8,
+    "ma20": 571.07,
+    "disparity20": 3.3,
+    "volume": 3053700,
+    "vol_ratio": 47.2
   },
   {
     "name": "인튜이트",
     "code": "INTU",
     "sector": "US (미국)",
-    "price": 269.49,
+    "price": 273.72,
     "rsi": {
-      "day": 29.5,
-      "week": 36.8,
-      "month": 33.1
+      "day": 32.0,
+      "week": 37.6,
+      "month": 33.5
     },
-    "mdd": -59.9,
-    "ma20": 319.05,
-    "disparity20": -15.5,
-    "volume": 1630273,
-    "vol_ratio": 97.8
+    "mdd": -59.3,
+    "ma20": 315.19,
+    "disparity20": -13.2,
+    "volume": 3578400,
+    "vol_ratio": 74.2
   },
   {
     "name": "텍사스인스트루먼트",
     "code": "TXN",
     "sector": "US (미국)",
-    "price": 288.14,
+    "price": 295.0,
     "rsi": {
-      "day": 50.3,
-      "week": 53.8,
-      "month": 63.7
+      "day": 52.8,
+      "week": 55.3,
+      "month": 64.4
     },
-    "mdd": -12.9,
-    "ma20": 291.27,
-    "disparity20": -1.1,
-    "volume": 2645883,
-    "vol_ratio": 37.4
+    "mdd": -10.8,
+    "ma20": 290.74,
+    "disparity20": 1.5,
+    "volume": 7776100,
+    "vol_ratio": 80.6
   },
   {
     "name": "버라이즌",
     "code": "VZ",
     "sector": "US (미국)",
-    "price": 47.08,
+    "price": 46.8,
     "rsi": {
-      "day": 58.7,
-      "week": 54.5,
-      "month": 60.2
+      "day": 55.7,
+      "week": 53.5,
+      "month": 59.4
     },
-    "mdd": -7.5,
-    "ma20": 46.31,
-    "disparity20": 1.7,
-    "volume": 11790086,
-    "vol_ratio": 118.8
+    "mdd": -8.0,
+    "ma20": 46.41,
+    "disparity20": 0.8,
+    "volume": 15190600,
+    "vol_ratio": 45.3
   },
   {
     "name": "어플라이드머티어리얼즈",
     "code": "AMAT",
     "sector": "US (미국)",
-    "price": 333.02,
+    "price": 345.56,
     "rsi": {
-      "day": 42.9,
-      "week": 39.9,
-      "month": 50.5
+      "day": 46.0,
+      "week": 41.6,
+      "month": 51.4
     },
-    "mdd": -54.9,
-    "ma20": 349.53,
-    "disparity20": -4.7,
-    "volume": 4065417,
-    "vol_ratio": 81.9
+    "mdd": -53.2,
+    "ma20": 348.04,
+    "disparity20": -0.7,
+    "volume": 8178700,
+    "vol_ratio": 81.1
   },
   {
     "name": "서비스나우",
     "code": "NOW",
     "sector": "US (미국)",
-    "price": 91.0,
+    "price": 90.58,
     "rsi": {
-      "day": 30.6,
-      "week": 38.7,
-      "month": 35.2
+      "day": 30.3,
+      "week": 38.5,
+      "month": 35.1
     },
-    "mdd": -48.0,
-    "ma20": 97.76,
-    "disparity20": -6.9,
-    "volume": 9587668,
-    "vol_ratio": 134.7
+    "mdd": -48.2,
+    "ma20": 96.97,
+    "disparity20": -6.6,
+    "volume": 16737200,
+    "vol_ratio": 81.2
   },
   {
     "name": "인튜이티브서지컬",
     "code": "ISRG",
     "sector": "US (미국)",
-    "price": 429.58,
+    "price": 416.49,
     "rsi": {
-      "day": 49.4,
-      "week": 52.0,
-      "month": 43.5
+      "day": 44.3,
+      "week": 49.4,
+      "month": 41.7
     },
-    "mdd": -28.9,
-    "ma20": 437.89,
-    "disparity20": -1.9,
-    "volume": 1018114,
-    "vol_ratio": 123.4
+    "mdd": -31.0,
+    "ma20": 436.83,
+    "disparity20": -4.7,
+    "volume": 2136200,
+    "vol_ratio": 62.2
   },
   {
     "name": "디즈니",
     "code": "DIS",
     "sector": "US (미국)",
-    "price": 127.86,
+    "price": 130.98,
     "rsi": {
-      "day": 71.7,
-      "week": 71.6,
-      "month": 63.7
+      "day": 75.1,
+      "week": 73.5,
+      "month": 65.2
     },
-    "mdd": -0.2,
-    "ma20": 119.76,
-    "disparity20": 6.8,
-    "volume": 6889088,
-    "vol_ratio": 99.4
+    "mdd": -0.5,
+    "ma20": 120.68,
+    "disparity20": 8.5,
+    "volume": 15954600,
+    "vol_ratio": 68.4
   },
   {
     "name": "스타벅스",
     "code": "SBUX",
     "sector": "US (미국)",
-    "price": 109.24,
+    "price": 109.47,
     "rsi": {
-      "day": 60.0,
-      "week": 60.9,
-      "month": 60.3
+      "day": 60.5,
+      "week": 61.1,
+      "month": 60.4
     },
-    "mdd": -1.4,
-    "ma20": 106.96,
+    "mdd": -1.2,
+    "ma20": 107.24,
     "disparity20": 2.1,
-    "volume": 4225412,
-    "vol_ratio": 102.1
+    "volume": 8252800,
+    "vol_ratio": 79.2
   },
   {
     "name": "마이크론",
     "code": "MU",
     "sector": "US (미국)",
-    "price": 700.07,
+    "price": 731.58,
     "rsi": {
-      "day": 45.3,
-      "week": 44.2,
-      "month": 57.3
+      "day": 48.1,
+      "week": 45.9,
+      "month": 58.1
     },
-    "mdd": -44.2,
-    "ma20": 719.2,
-    "disparity20": -2.7,
-    "volume": 27354333,
-    "vol_ratio": 101.7
+    "mdd": -41.7,
+    "ma20": 713.62,
+    "disparity20": 2.5,
+    "volume": 36581500,
+    "vol_ratio": 87.6
   }
 ]
