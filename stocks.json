@@ -1459,800 +1459,800 @@
     "name": "애플",
     "code": "AAPL",
     "sector": "US (미국)",
-    "price": 338.73,
+    "price": 337.33,
     "rsi": {
-      "day": 45.5,
-      "week": 54.2,
-      "month": 67.5
+      "day": 44.1,
+      "week": 53.6,
+      "month": 68.0
     },
-    "mdd": -6.1,
-    "ma20": 340.98,
-    "disparity20": -0.7,
-    "volume": 2415179,
-    "vol_ratio": 8.7
+    "mdd": -6.5,
+    "ma20": 340.91,
+    "disparity20": -1.0,
+    "volume": 26279100,
+    "vol_ratio": 94.6
   },
   {
     "name": "마이크로소프트",
     "code": "MSFT",
     "sector": "US (미국)",
-    "price": 459.46,
+    "price": 457.31,
     "rsi": {
-      "day": 46.3,
-      "week": 46.4,
-      "month": 51.0
+      "day": 45.2,
+      "week": 45.9,
+      "month": 50.8
     },
-    "mdd": -17.7,
-    "ma20": 452.39,
-    "disparity20": 1.6,
-    "volume": 1070981,
-    "vol_ratio": 7.0
+    "mdd": -18.1,
+    "ma20": 452.28,
+    "disparity20": 1.1,
+    "volume": 14573500,
+    "vol_ratio": 95.8
   },
   {
     "name": "엔비디아",
     "code": "NVDA",
     "sector": "US (미국)",
-    "price": 136.32,
+    "price": 134.85,
     "rsi": {
-      "day": 43.6,
-      "week": 35.5,
-      "month": 39.8
+      "day": 42.6,
+      "week": 35.2,
+      "month": 40.0
     },
-    "mdd": -43.9,
-    "ma20": 134.76,
-    "disparity20": 1.2,
-    "volume": 22433660,
-    "vol_ratio": 14.3
+    "mdd": -44.5,
+    "ma20": 134.68,
+    "disparity20": 0.1,
+    "volume": 140789800,
+    "vol_ratio": 89.1
   },
   {
     "name": "알파벳A",
     "code": "GOOGL",
     "sector": "US (미국)",
-    "price": 281.18,
+    "price": 281.25,
     "rsi": {
       "day": 46.7,
       "week": 41.7,
-      "month": 50.5
+      "month": 50.0
     },
     "mdd": -31.0,
-    "ma20": 281.56,
+    "ma20": 281.57,
     "disparity20": -0.1,
-    "volume": 2120456,
-    "vol_ratio": 10.0
+    "volume": 20826300,
+    "vol_ratio": 98.2
   },
   {
     "name": "아마존",
     "code": "AMZN",
     "sector": "US (미국)",
-    "price": 269.79,
+    "price": 270.02,
     "rsi": {
-      "day": 57.6,
-      "week": 56.8,
-      "month": 58.5
+      "day": 57.9,
+      "week": 56.9,
+      "month": 57.9
     },
-    "mdd": -6.1,
-    "ma20": 262.28,
+    "mdd": -6.0,
+    "ma20": 262.29,
     "disparity20": 2.9,
-    "volume": 2626783,
-    "vol_ratio": 10.4
+    "volume": 24761700,
+    "vol_ratio": 98.0
   },
   {
     "name": "메타",
     "code": "META",
     "sector": "US (미국)",
-    "price": 700.77,
+    "price": 703.13,
     "rsi": {
-      "day": 55.5,
-      "week": 55.4,
-      "month": 55.7
+      "day": 56.3,
+      "week": 55.7,
+      "month": 54.6
     },
-    "mdd": -10.1,
-    "ma20": 686.93,
-    "disparity20": 2.0,
-    "volume": 1297352,
-    "vol_ratio": 11.2
+    "mdd": -9.8,
+    "ma20": 687.05,
+    "disparity20": 2.3,
+    "volume": 14051700,
+    "vol_ratio": 120.8
   },
   {
     "name": "테슬라",
     "code": "TSLA",
     "sector": "US (미국)",
-    "price": 388.46,
+    "price": 389.99,
     "rsi": {
-      "day": 52.8,
-      "week": 51.6,
-      "month": 50.1
+      "day": 53.5,
+      "week": 51.9,
+      "month": 50.3
     },
-    "mdd": -15.1,
-    "ma20": 379.66,
-    "disparity20": 2.3,
-    "volume": 3657568,
-    "vol_ratio": 18.6
+    "mdd": -14.8,
+    "ma20": 379.74,
+    "disparity20": 2.7,
+    "volume": 24193400,
+    "vol_ratio": 122.7
   },
   {
     "name": "버크셔해서웨이",
     "code": "BRK-B",
     "sector": "US (미국)",
-    "price": 588.85,
+    "price": 587.01,
     "rsi": {
-      "day": 63.1,
-      "week": 66.9,
-      "month": 70.5
+      "day": 60.9,
+      "week": 66.3,
+      "month": 69.9
     },
-    "mdd": -1.4,
-    "ma20": 575.89,
-    "disparity20": 2.2,
-    "volume": 186315,
-    "vol_ratio": 6.2
+    "mdd": -1.7,
+    "ma20": 575.8,
+    "disparity20": 1.9,
+    "volume": 3572000,
+    "vol_ratio": 118.7
   },
   {
     "name": "브로드컴",
     "code": "AVGO",
     "sector": "US (미국)",
-    "price": 391.04,
+    "price": 386.85,
     "rsi": {
-      "day": 61.2,
-      "week": 57.1,
-      "month": 60.0
+      "day": 59.2,
+      "week": 56.2,
+      "month": 59.8
     },
-    "mdd": -20.6,
-    "ma20": 363.91,
-    "disparity20": 7.5,
-    "volume": 1405987,
-    "vol_ratio": 8.6
+    "mdd": -21.4,
+    "ma20": 363.7,
+    "disparity20": 6.4,
+    "volume": 14154300,
+    "vol_ratio": 86.2
   },
   {
     "name": "TSMC",
     "code": "TSM",
     "sector": "US (미국)",
-    "price": 340.67,
+    "price": 339.09,
     "rsi": {
-      "day": 44.6,
-      "week": 41.4,
-      "month": 52.5
+      "day": 44.0,
+      "week": 41.2,
+      "month": 52.1
     },
-    "mdd": -29.9,
-    "ma20": 343.3,
-    "disparity20": -0.8,
-    "volume": 1350867,
-    "vol_ratio": 18.7
+    "mdd": -30.2,
+    "ma20": 343.22,
+    "disparity20": -1.2,
+    "volume": 7402500,
+    "vol_ratio": 102.3
   },
   {
     "name": "일라이릴리",
     "code": "LLY",
     "sector": "US (미국)",
-    "price": 1335.52,
+    "price": 1326.73,
     "rsi": {
-      "day": 44.5,
-      "week": 56.0,
-      "month": 68.7
+      "day": 42.4,
+      "week": 55.3,
+      "month": 67.8
     },
-    "mdd": -9.5,
-    "ma20": 1359.44,
-    "disparity20": -1.8,
-    "volume": 147770,
-    "vol_ratio": 10.9
+    "mdd": -10.1,
+    "ma20": 1359.0,
+    "disparity20": -2.4,
+    "volume": 1827600,
+    "vol_ratio": 134.6
   },
   {
     "name": "월마트",
     "code": "WMT",
     "sector": "US (미국)",
-    "price": 123.26,
+    "price": 123.21,
     "rsi": {
-      "day": 47.6,
+      "day": 47.4,
       "week": 54.6,
-      "month": 60.4
+      "month": 59.6
     },
     "mdd": -8.4,
     "ma20": 123.54,
-    "disparity20": -0.2,
-    "volume": 781579,
-    "vol_ratio": 5.8
+    "disparity20": -0.3,
+    "volume": 10929600,
+    "vol_ratio": 81.3
   },
   {
     "name": "JP모건",
     "code": "JPM",
     "sector": "US (미국)",
-    "price": 306.6,
+    "price": 305.29,
     "rsi": {
-      "day": 43.2,
-      "week": 41.6,
-      "month": 53.3
+      "day": 41.9,
+      "week": 41.1,
+      "month": 51.3
     },
-    "mdd": -15.9,
-    "ma20": 306.84,
-    "disparity20": -0.1,
-    "volume": 328206,
-    "vol_ratio": 5.0
+    "mdd": -16.3,
+    "ma20": 306.78,
+    "disparity20": -0.5,
+    "volume": 5365600,
+    "vol_ratio": 82.0
   },
   {
     "name": "비자",
     "code": "V",
     "sector": "US (미국)",
-    "price": 440.33,
+    "price": 434.24,
     "rsi": {
-      "day": 58.5,
-      "week": 68.7,
-      "month": 72.9
+      "day": 52.6,
+      "week": 65.5,
+      "month": 71.4
     },
-    "mdd": -1.9,
-    "ma20": 434.28,
-    "disparity20": 1.4,
-    "volume": 421104,
-    "vol_ratio": 12.3
+    "mdd": -3.2,
+    "ma20": 433.97,
+    "disparity20": 0.1,
+    "volume": 7155000,
+    "vol_ratio": 208.3
   },
   {
     "name": "유나이티드헬스",
     "code": "UNH",
     "sector": "US (미국)",
-    "price": 349.77,
+    "price": 350.1,
     "rsi": {
-      "day": 46.1,
-      "week": 43.7,
-      "month": 46.1
+      "day": 46.4,
+      "week": 43.8,
+      "month": 45.2
     },
-    "mdd": -23.3,
-    "ma20": 349.94,
-    "disparity20": -0.0,
-    "volume": 404287,
-    "vol_ratio": 12.6
+    "mdd": -23.2,
+    "ma20": 349.96,
+    "disparity20": 0.0,
+    "volume": 3552300,
+    "vol_ratio": 110.3
   },
   {
     "name": "엑슨모빌",
     "code": "XOM",
     "sector": "US (미국)",
-    "price": 162.69,
+    "price": 163.73,
     "rsi": {
-      "day": 56.1,
-      "week": 52.5,
-      "month": 62.0
+      "day": 57.8,
+      "week": 53.2,
+      "month": 62.4
     },
-    "mdd": -13.1,
-    "ma20": 157.86,
-    "disparity20": 3.1,
-    "volume": 967391,
-    "vol_ratio": 8.7
+    "mdd": -12.6,
+    "ma20": 157.92,
+    "disparity20": 3.7,
+    "volume": 22163400,
+    "vol_ratio": 200.5
   },
   {
     "name": "오라클",
     "code": "ORCL",
     "sector": "US (미국)",
-    "price": 112.0,
+    "price": 111.04,
     "rsi": {
-      "day": 48.4,
-      "week": 42.2,
-      "month": 40.5
+      "day": 47.4,
+      "week": 41.9,
+      "month": 40.1
     },
-    "mdd": -54.9,
-    "ma20": 109.28,
-    "disparity20": 2.5,
-    "volume": 1996370,
-    "vol_ratio": 8.4
+    "mdd": -55.3,
+    "ma20": 109.23,
+    "disparity20": 1.7,
+    "volume": 19478300,
+    "vol_ratio": 82.2
   },
   {
     "name": "마스터카드",
     "code": "MA",
     "sector": "US (미국)",
-    "price": 671.7,
+    "price": 663.6,
     "rsi": {
-      "day": 55.4,
-      "week": 64.9,
-      "month": 69.0
+      "day": 50.7,
+      "week": 62.6,
+      "month": 67.6
     },
-    "mdd": -2.1,
-    "ma20": 666.46,
-    "disparity20": 0.8,
-    "volume": 156733,
-    "vol_ratio": 7.9
+    "mdd": -3.3,
+    "ma20": 666.05,
+    "disparity20": -0.4,
+    "volume": 3811400,
+    "vol_ratio": 192.9
   },
   {
     "name": "홈디포",
     "code": "HD",
     "sector": "US (미국)",
-    "price": 318.51,
+    "price": 319.86,
     "rsi": {
-      "day": 31.8,
-      "week": 45.8,
-      "month": 45.0
+      "day": 32.8,
+      "week": 46.2,
+      "month": 44.4
     },
-    "mdd": -17.6,
-    "ma20": 337.08,
-    "disparity20": -5.5,
-    "volume": 292359,
-    "vol_ratio": 11.9
+    "mdd": -17.3,
+    "ma20": 337.15,
+    "disparity20": -5.1,
+    "volume": 3247700,
+    "vol_ratio": 132.0
   },
   {
     "name": "P&G",
     "code": "PG",
     "sector": "US (미국)",
-    "price": 173.04,
+    "price": 172.63,
     "rsi": {
-      "day": 51.0,
-      "week": 69.0,
-      "month": 64.2
+      "day": 49.7,
+      "week": 68.2,
+      "month": 64.0
     },
-    "mdd": -2.9,
-    "ma20": 174.39,
-    "disparity20": -0.8,
-    "volume": 242527,
-    "vol_ratio": 4.7
+    "mdd": -3.1,
+    "ma20": 174.37,
+    "disparity20": -1.0,
+    "volume": 5561700,
+    "vol_ratio": 108.0
   },
   {
     "name": "코스트코",
     "code": "COST",
     "sector": "US (미국)",
-    "price": 1053.0,
+    "price": 1051.37,
     "rsi": {
-      "day": 51.7,
-      "week": 61.9,
-      "month": 62.2
+      "day": 51.0,
+      "week": 61.6,
+      "month": 61.1
     },
-    "mdd": -5.9,
-    "ma20": 1054.77,
-    "disparity20": -0.2,
-    "volume": 46278,
-    "vol_ratio": 3.4
+    "mdd": -6.0,
+    "ma20": 1054.68,
+    "disparity20": -0.3,
+    "volume": 1022800,
+    "vol_ratio": 74.2
   },
   {
     "name": "존슨앤드존슨",
     "code": "JNJ",
     "sector": "US (미국)",
-    "price": 257.91,
+    "price": 257.09,
     "rsi": {
-      "day": 43.8,
-      "week": 49.6,
-      "month": 72.4
+      "day": 42.6,
+      "week": 49.2,
+      "month": 71.5
     },
-    "mdd": -10.7,
-    "ma20": 259.2,
-    "disparity20": -0.5,
-    "volume": 211102,
-    "vol_ratio": 5.6
+    "mdd": -11.0,
+    "ma20": 259.16,
+    "disparity20": -0.8,
+    "volume": 4583700,
+    "vol_ratio": 122.7
   },
   {
     "name": "애브비",
     "code": "ABBV",
     "sector": "US (미국)",
-    "price": 292.43,
+    "price": 290.78,
     "rsi": {
-      "day": 55.2,
-      "week": 64.9,
-      "month": 79.8
+      "day": 52.4,
+      "week": 63.6,
+      "month": 79.1
     },
-    "mdd": -3.5,
-    "ma20": 289.2,
-    "disparity20": 1.1,
-    "volume": 140507,
-    "vol_ratio": 5.5
+    "mdd": -4.0,
+    "ma20": 289.12,
+    "disparity20": 0.6,
+    "volume": 3663400,
+    "vol_ratio": 144.5
   },
   {
     "name": "뱅크오브아메리카",
     "code": "BAC",
     "sector": "US (미국)",
-    "price": 46.51,
+    "price": 46.49,
     "rsi": {
-      "day": 44.6,
+      "day": 44.5,
       "week": 37.4,
-      "month": 45.1
+      "month": 44.4
     },
     "mdd": -27.9,
     "ma20": 46.27,
     "disparity20": 0.5,
-    "volume": 1343595,
-    "vol_ratio": 7.2
+    "volume": 19404500,
+    "vol_ratio": 104.2
   },
   {
     "name": "세일즈포스",
     "code": "CRM",
     "sector": "US (미국)",
-    "price": 152.63,
+    "price": 152.53,
     "rsi": {
       "day": 25.0,
       "week": 35.3,
-      "month": 35.5
+      "month": 35.2
     },
-    "mdd": -42.8,
+    "mdd": -42.9,
     "ma20": 163.41,
-    "disparity20": -6.6,
-    "volume": 461353,
-    "vol_ratio": 6.6
+    "disparity20": -6.7,
+    "volume": 5583000,
+    "vol_ratio": 80.0
   },
   {
     "name": "넷플릭스",
     "code": "NFLX",
     "sector": "US (미국)",
-    "price": 61.76,
+    "price": 62.34,
     "rsi": {
-      "day": 49.0,
-      "week": 40.6,
-      "month": 33.4
+      "day": 51.1,
+      "week": 41.2,
+      "month": 32.6
     },
-    "mdd": -43.3,
-    "ma20": 61.29,
-    "disparity20": 0.8,
-    "volume": 2531826,
-    "vol_ratio": 9.2
+    "mdd": -42.8,
+    "ma20": 61.32,
+    "disparity20": 1.7,
+    "volume": 27181900,
+    "vol_ratio": 99.1
   },
   {
     "name": "코카콜라",
     "code": "KO",
     "sector": "US (미국)",
-    "price": 93.79,
+    "price": 93.24,
     "rsi": {
-      "day": 46.6,
-      "week": 59.9,
-      "month": 75.9
+      "day": 43.7,
+      "week": 58.4,
+      "month": 74.6
     },
-    "mdd": -6.2,
-    "ma20": 94.33,
-    "disparity20": -0.6,
-    "volume": 760247,
-    "vol_ratio": 8.7
+    "mdd": -6.8,
+    "ma20": 94.3,
+    "disparity20": -1.1,
+    "volume": 11099000,
+    "vol_ratio": 126.8
   },
   {
     "name": "쉐브론",
     "code": "CVX",
     "sector": "US (미국)",
-    "price": 214.25,
+    "price": 215.87,
     "rsi": {
-      "day": 58.2,
-      "week": 55.8,
-      "month": 64.0
+      "day": 60.1,
+      "week": 56.6,
+      "month": 64.2
     },
-    "mdd": -8.6,
-    "ma20": 206.75,
-    "disparity20": 3.6,
-    "volume": 558394,
-    "vol_ratio": 11.9
+    "mdd": -8.0,
+    "ma20": 206.83,
+    "disparity20": 4.4,
+    "volume": 12624200,
+    "vol_ratio": 268.5
   },
   {
     "name": "머크",
     "code": "MRK",
     "sector": "US (미국)",
-    "price": 137.12,
+    "price": 137.39,
     "rsi": {
-      "day": 44.9,
-      "week": 50.6,
-      "month": 66.9
+      "day": 45.7,
+      "week": 50.8,
+      "month": 67.3
     },
-    "mdd": -11.5,
-    "ma20": 138.52,
-    "disparity20": -1.0,
-    "volume": 553068,
-    "vol_ratio": 12.1
+    "mdd": -11.4,
+    "ma20": 138.53,
+    "disparity20": -0.8,
+    "volume": 6777600,
+    "vol_ratio": 148.8
   },
   {
     "name": "AMD",
     "code": "AMD",
     "sector": "US (미국)",
-    "price": 468.16,
+    "price": 466.37,
     "rsi": {
-      "day": 49.3,
-      "week": 49.4,
+      "day": 48.9,
+      "week": 49.2,
       "month": 60.9
     },
-    "mdd": -28.9,
-    "ma20": 460.26,
-    "disparity20": 1.7,
-    "volume": 2200370,
-    "vol_ratio": 16.9
+    "mdd": -29.2,
+    "ma20": 460.17,
+    "disparity20": 1.3,
+    "volume": 15765300,
+    "vol_ratio": 121.0
   },
   {
     "name": "펩시코",
     "code": "PEP",
     "sector": "US (미국)",
-    "price": 139.19,
+    "price": 139.26,
     "rsi": {
-      "day": 51.2,
-      "week": 51.5,
-      "month": 50.1
+      "day": 51.4,
+      "week": 51.6,
+      "month": 50.3
     },
-    "mdd": -15.5,
-    "ma20": 138.12,
+    "mdd": -15.4,
+    "ma20": 138.13,
     "disparity20": 0.8,
-    "volume": 281716,
-    "vol_ratio": 5.3
+    "volume": 4388900,
+    "vol_ratio": 82.3
   },
   {
     "name": "써모피셔",
     "code": "TMO",
     "sector": "US (미국)",
-    "price": 720.91,
+    "price": 720.36,
     "rsi": {
-      "day": 57.3,
-      "week": 64.6,
-      "month": 71.9
+      "day": 57.0,
+      "week": 64.5,
+      "month": 70.8
     },
-    "mdd": -1.5,
-    "ma20": 705.49,
-    "disparity20": 2.2,
-    "volume": 75588,
-    "vol_ratio": 5.8
+    "mdd": -1.6,
+    "ma20": 705.47,
+    "disparity20": 2.1,
+    "volume": 1075600,
+    "vol_ratio": 82.7
   },
   {
     "name": "어도비",
     "code": "ADBE",
     "sector": "US (미국)",
-    "price": 201.38,
+    "price": 202.2,
     "rsi": {
-      "day": 37.4,
-      "week": 38.0,
-      "month": 32.2
+      "day": 38.2,
+      "week": 38.2,
+      "month": 32.4
     },
-    "mdd": -41.5,
-    "ma20": 207.1,
-    "disparity20": -2.8,
-    "volume": 235163,
-    "vol_ratio": 6.8
+    "mdd": -41.2,
+    "ma20": 207.14,
+    "disparity20": -2.4,
+    "volume": 3514500,
+    "vol_ratio": 101.0
   },
   {
     "name": "웰스파고",
     "code": "WFC",
     "sector": "US (미국)",
-    "price": 78.14,
+    "price": 78.06,
     "rsi": {
-      "day": 45.4,
-      "week": 44.5,
-      "month": 49.4
+      "day": 45.1,
+      "week": 44.4,
+      "month": 47.3
     },
-    "mdd": -18.3,
+    "mdd": -18.4,
     "ma20": 78.04,
-    "disparity20": 0.1,
-    "volume": 351436,
-    "vol_ratio": 3.2
+    "disparity20": 0.0,
+    "volume": 8417600,
+    "vol_ratio": 77.1
   },
   {
     "name": "액센츄어",
     "code": "ACN",
     "sector": "US (미국)",
-    "price": 233.55,
+    "price": 234.04,
     "rsi": {
-      "day": 51.6,
-      "week": 55.8,
-      "month": 48.3
+      "day": 52.0,
+      "week": 56.0,
+      "month": 47.2
     },
-    "mdd": -17.5,
-    "ma20": 233.13,
-    "disparity20": 0.2,
-    "volume": 193500,
-    "vol_ratio": 8.4
+    "mdd": -17.3,
+    "ma20": 233.16,
+    "disparity20": 0.4,
+    "volume": 2809200,
+    "vol_ratio": 121.5
   },
   {
     "name": "맥도날드",
     "code": "MCD",
     "sector": "US (미국)",
-    "price": 287.24,
+    "price": 288.55,
     "rsi": {
-      "day": 60.3,
-      "week": 62.2,
-      "month": 52.4
+      "day": 63.0,
+      "week": 62.9,
+      "month": 52.8
     },
-    "mdd": -13.7,
-    "ma20": 284.26,
-    "disparity20": 1.1,
-    "volume": 104040,
-    "vol_ratio": 6.2
+    "mdd": -13.3,
+    "ma20": 284.33,
+    "disparity20": 1.5,
+    "volume": 1892800,
+    "vol_ratio": 112.1
   },
   {
     "name": "시스코",
     "code": "CSCO",
     "sector": "US (미국)",
-    "price": 136.53,
+    "price": 134.31,
     "rsi": {
-      "day": 75.9,
-      "week": 68.6,
-      "month": 78.4
+      "day": 70.9,
+      "week": 67.7,
+      "month": 77.8
     },
-    "mdd": -2.5,
-    "ma20": 124.08,
-    "disparity20": 10.0,
-    "volume": 1273368,
-    "vol_ratio": 5.6
+    "mdd": -4.1,
+    "ma20": 123.97,
+    "disparity20": 8.3,
+    "volume": 23173700,
+    "vol_ratio": 102.5
   },
   {
     "name": "퀄컴",
     "code": "QCOM",
     "sector": "US (미국)",
-    "price": 160.11,
+    "price": 158.28,
     "rsi": {
-      "day": 47.4,
-      "week": 47.0,
-      "month": 49.5
+      "day": 45.8,
+      "week": 46.4,
+      "month": 48.5
     },
-    "mdd": -37.5,
-    "ma20": 160.23,
-    "disparity20": -0.1,
-    "volume": 365627,
-    "vol_ratio": 7.1
+    "mdd": -38.2,
+    "ma20": 160.14,
+    "disparity20": -1.2,
+    "volume": 5630500,
+    "vol_ratio": 109.4
   },
   {
     "name": "GE에어로스페이스",
     "code": "GE",
     "sector": "US (미국)",
-    "price": 343.95,
+    "price": 340.96,
     "rsi": {
-      "day": 52.6,
-      "week": 54.3,
-      "month": 63.2
+      "day": 50.8,
+      "week": 53.5,
+      "month": 61.7
     },
-    "mdd": -11.3,
-    "ma20": 342.27,
-    "disparity20": 0.5,
-    "volume": 329818,
-    "vol_ratio": 9.2
+    "mdd": -12.1,
+    "ma20": 342.12,
+    "disparity20": -0.3,
+    "volume": 3675100,
+    "vol_ratio": 102.2
   },
   {
     "name": "IBM",
     "code": "IBM",
     "sector": "US (미국)",
-    "price": 283.75,
+    "price": 279.22,
     "rsi": {
-      "day": 63.3,
-      "week": 61.4,
-      "month": 56.6
+      "day": 58.4,
+      "week": 59.6,
+      "month": 54.9
     },
-    "mdd": -13.4,
-    "ma20": 277.54,
-    "disparity20": 2.2,
-    "volume": 218913,
-    "vol_ratio": 8.2
+    "mdd": -14.8,
+    "ma20": 277.31,
+    "disparity20": 0.7,
+    "volume": 3310200,
+    "vol_ratio": 124.3
   },
   {
     "name": "캐터필러",
     "code": "CAT",
     "sector": "US (미국)",
-    "price": 571.13,
+    "price": 567.74,
     "rsi": {
-      "day": 47.7,
-      "week": 38.5,
-      "month": 47.8
+      "day": 46.5,
+      "week": 38.3,
+      "month": 47.5
     },
-    "mdd": -46.6,
-    "ma20": 566.86,
-    "disparity20": 0.8,
-    "volume": 144214,
-    "vol_ratio": 10.0
+    "mdd": -46.9,
+    "ma20": 566.7,
+    "disparity20": 0.2,
+    "volume": 1626300,
+    "vol_ratio": 113.3
   },
   {
     "name": "인튜이트",
     "code": "INTU",
     "sector": "US (미국)",
-    "price": 275.68,
+    "price": 274.99,
     "rsi": {
-      "day": 41.7,
-      "week": 38.9,
-      "month": 33.8
+      "day": 41.2,
+      "week": 38.8,
+      "month": 33.9
     },
-    "mdd": -57.5,
-    "ma20": 277.25,
-    "disparity20": -0.6,
-    "volume": 170554,
-    "vol_ratio": 7.8
+    "mdd": -57.6,
+    "ma20": 277.21,
+    "disparity20": -0.8,
+    "volume": 1691400,
+    "vol_ratio": 77.5
   },
   {
     "name": "텍사스인스트루먼트",
     "code": "TXN",
     "sector": "US (미국)",
-    "price": 286.02,
+    "price": 283.62,
     "rsi": {
-      "day": 49.7,
-      "week": 52.4,
-      "month": 63.0
+      "day": 48.5,
+      "week": 51.8,
+      "month": 62.6
     },
-    "mdd": -13.5,
-    "ma20": 284.05,
-    "disparity20": 0.7,
-    "volume": 183833,
-    "vol_ratio": 4.6
+    "mdd": -14.2,
+    "ma20": 283.93,
+    "disparity20": -0.1,
+    "volume": 3625100,
+    "vol_ratio": 89.9
   },
   {
     "name": "버라이즌",
     "code": "VZ",
     "sector": "US (미국)",
-    "price": 50.88,
+    "price": 51.16,
     "rsi": {
-      "day": 66.8,
-      "week": 63.5,
-      "month": 65.6
+      "day": 70.2,
+      "week": 64.6,
+      "month": 65.9
     },
-    "mdd": -1.5,
-    "ma20": 49.42,
-    "disparity20": 3.0,
-    "volume": 1049426,
-    "vol_ratio": 8.9
+    "mdd": -1.0,
+    "ma20": 49.43,
+    "disparity20": 3.5,
+    "volume": 11096500,
+    "vol_ratio": 93.7
   },
   {
     "name": "어플라이드머티어리얼즈",
     "code": "AMAT",
     "sector": "US (미국)",
-    "price": 288.51,
+    "price": 286.24,
     "rsi": {
-      "day": 39.8,
-      "week": 36.2,
-      "month": 47.7
+      "day": 39.2,
+      "week": 36.0,
+      "month": 47.4
     },
-    "mdd": -60.9,
-    "ma20": 308.65,
-    "disparity20": -6.5,
-    "volume": 498472,
-    "vol_ratio": 9.9
+    "mdd": -61.2,
+    "ma20": 308.54,
+    "disparity20": -7.2,
+    "volume": 5413700,
+    "vol_ratio": 107.9
   },
   {
     "name": "서비스나우",
     "code": "NOW",
     "sector": "US (미국)",
-    "price": 80.77,
+    "price": 81.63,
     "rsi": {
-      "day": 39.5,
-      "week": 37.0,
-      "month": 33.4
+      "day": 41.5,
+      "week": 37.5,
+      "month": 33.8
     },
-    "mdd": -49.4,
-    "ma20": 80.43,
-    "disparity20": 0.4,
-    "volume": 1498277,
-    "vol_ratio": 10.9
+    "mdd": -48.8,
+    "ma20": 80.47,
+    "disparity20": 1.4,
+    "volume": 16369300,
+    "vol_ratio": 119.2
   },
   {
     "name": "인튜이티브서지컬",
     "code": "ISRG",
     "sector": "US (미국)",
-    "price": 429.27,
+    "price": 430.44,
     "rsi": {
-      "day": 53.0,
-      "week": 51.9,
-      "month": 43.4
+      "day": 53.7,
+      "week": 52.2,
+      "month": 41.9
     },
-    "mdd": -28.9,
-    "ma20": 420.25,
-    "disparity20": 2.1,
-    "volume": 72084,
-    "vol_ratio": 5.0
+    "mdd": -28.7,
+    "ma20": 420.3,
+    "disparity20": 2.4,
+    "volume": 1425700,
+    "vol_ratio": 98.4
   },
   {
     "name": "디즈니",
     "code": "DIS",
     "sector": "US (미국)",
-    "price": 133.93,
+    "price": 133.12,
     "rsi": {
-      "day": 63.4,
-      "week": 71.8,
-      "month": 66.9
+      "day": 60.7,
+      "week": 70.5,
+      "month": 66.4
     },
-    "mdd": -2.0,
-    "ma20": 131.57,
-    "disparity20": 1.8,
-    "volume": 379548,
-    "vol_ratio": 6.2
+    "mdd": -2.6,
+    "ma20": 131.53,
+    "disparity20": 1.2,
+    "volume": 6272900,
+    "vol_ratio": 102.9
   },
   {
     "name": "스타벅스",
     "code": "SBUX",
     "sector": "US (미국)",
-    "price": 105.57,
+    "price": 105.71,
     "rsi": {
-      "day": 49.5,
-      "week": 54.5,
-      "month": 57.4
+      "day": 49.8,
+      "week": 54.7,
+      "month": 55.9
     },
-    "mdd": -5.8,
-    "ma20": 105.8,
-    "disparity20": -0.2,
-    "volume": 269552,
-    "vol_ratio": 6.8
+    "mdd": -5.7,
+    "ma20": 105.81,
+    "disparity20": -0.1,
+    "volume": 4684900,
+    "vol_ratio": 117.9
   },
   {
     "name": "마이크론",
     "code": "MU",
     "sector": "US (미국)",
-    "price": 693.42,
+    "price": 680.03,
     "rsi": {
-      "day": 42.8,
-      "week": 44.2,
-      "month": 57.0
+      "day": 41.5,
+      "week": 43.6,
+      "month": 56.5
     },
-    "mdd": -44.7,
-    "ma20": 747.05,
-    "disparity20": -7.2,
-    "volume": 5143402,
-    "vol_ratio": 20.5
+    "mdd": -45.8,
+    "ma20": 746.38,
+    "disparity20": -8.9,
+    "volume": 26664600,
+    "vol_ratio": 105.7
   }
 ]
